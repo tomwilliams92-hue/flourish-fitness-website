@@ -53,14 +53,14 @@ window.FLOURISH_CLASSES = {
    "weekday": "Thursday",
    "start": "18:15",
    "minutes": 45,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s1hg3-20261126181500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s1hg3-20261203181500",
    "end": "19:00",
    "venue": "OMG Fabulous",
    "street": "StudiOMG 1 Former JPW Builders Yard Water Street",
    "town": "Abergele",
    "postcode": "LL22 7SH",
    "payg": 8.5,
-   "block": 15.5,
+   "block": 8.0,
    "description": [
     "Join us for a calm, welcoming, and supportive class designed especially for expectant mums. MumFit Preglates combines safe and effective prenatal exercises with the gentle flow of Pilates to help you stay strong, mobile, and connected during pregnancy."
    ],
@@ -75,14 +75,14 @@ window.FLOURISH_CLASSES = {
    "weekday": "Thursday",
    "start": "19:15",
    "minutes": 45,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s87kn-20261126191500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s87kn-20261203191500",
    "end": "20:00",
    "venue": "OMG Fabulous",
    "street": "StudiOMG 1 Former JPW Builders Yard Water Street",
    "town": "Abergele",
    "postcode": "LL22 7SH",
    "payg": 8.5,
-   "block": 15.5,
+   "block": 8.0,
    "description": [
     "Join us for a calming Pilates class designed to restore both body and mind. This gentle session is perfect for all levels – no previous Pilates experience is required."
    ],
@@ -136,22 +136,6 @@ window.FLOURISH_CLASSES = {
   }
  ],
  "sessions": [
-  {
-   "key": "mumfit preglates",
-   "title": "MumFit Preglates",
-   "date": "2026-11-26",
-   "start": "18:15",
-   "soldOut": false,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s1hg3-20261126181500"
-  },
-  {
-   "key": "pilates",
-   "title": "Pilates",
-   "date": "2026-11-26",
-   "start": "19:15",
-   "soldOut": false,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s87kn-20261126191500"
-  },
   {
    "key": "mumfit lift",
    "title": "MumFit Lift",
@@ -233,5 +217,5 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000"
   }
  ],
- "checked": "2026-11-24T13:17Z"
+ "checked": "2026-11-26T21:56Z"
 };
