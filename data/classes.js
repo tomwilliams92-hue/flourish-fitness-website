@@ -44,7 +44,7 @@ window.FLOURISH_CLASSES = {
    ],
    "blockOnly": false,
    "free": false,
-   "soldOutAll": true
+   "soldOutAll": false
   },
   {
    "key": "mumfit preglates",
@@ -110,7 +110,7 @@ window.FLOURISH_CLASSES = {
    ],
    "blockOnly": true,
    "free": false,
-   "soldOutAll": true
+   "soldOutAll": false
   },
   {
    "key": "mumfit lift+",
@@ -131,6 +131,28 @@ window.FLOURISH_CLASSES = {
     "MumFit Lift+ is a 4 Week Postnatal Small group PT(Bring Baby or Come Solo!)"
    ],
    "blockOnly": true,
+   "free": false,
+   "soldOutAll": false
+  },
+  {
+   "key": "mumfit pilates mum baby",
+   "title": "MumFit Pilates (Mum & Baby)",
+   "oneOff": true,
+   "weekday": "Monday",
+   "start": "09:45",
+   "minutes": 60,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-slpo7-20270125094500",
+   "end": "10:45",
+   "venue": "The Studio Arts Collective",
+   "street": "Unit 17, Business Park Warren Drive",
+   "town": "Prestatyn",
+   "postcode": "LL19 7HT",
+   "payg": 8.9,
+   "block": null,
+   "description": [
+    "A gentle, low-impact Pilates session designed to help you rebuild strength after having a baby, reconnect with your body and safely get moving again."
+   ],
+   "blockOnly": false,
    "free": false,
    "soldOutAll": false
   }
@@ -199,7 +221,199 @@ window.FLOURISH_CLASSES = {
    "start": "10:30",
    "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000"
+  },
+  {
+   "key": "women s hiit",
+   "title": "Women's HIIT",
+   "date": "2027-01-04",
+   "start": "18:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-swoip-20270104183000"
+  },
+  {
+   "key": "mumfit social",
+   "title": "MumFit Social",
+   "date": "2027-01-05",
+   "start": "10:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
+  },
+  {
+   "key": "mumfit lift",
+   "title": "MumFit Lift",
+   "date": "2027-01-08",
+   "start": "10:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500"
+  },
+  {
+   "key": "mumfit lift+",
+   "title": "MumFit Lift+",
+   "date": "2027-01-08",
+   "start": "11:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
+  },
+  {
+   "key": "women s hiit",
+   "title": "Women's HIIT",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-swoip-20270111183000"
+  },
+  {
+   "key": "mumfit social",
+   "title": "MumFit Social",
+   "date": "2027-01-12",
+   "start": "10:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
+  },
+  {
+   "key": "mumfit preglates",
+   "title": "MumFit Preglates",
+   "date": "2027-01-14",
+   "start": "18:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-stwvd-20270114181500"
+  },
+  {
+   "key": "pilates",
+   "title": "Pilates",
+   "date": "2027-01-14",
+   "start": "19:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sjxws-20270114191500"
+  },
+  {
+   "key": "mumfit lift",
+   "title": "MumFit Lift",
+   "date": "2027-01-15",
+   "start": "10:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500"
+  },
+  {
+   "key": "mumfit lift+",
+   "title": "MumFit Lift+",
+   "date": "2027-01-15",
+   "start": "11:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
+  },
+  {
+   "key": "women s hiit",
+   "title": "Women's HIIT",
+   "date": "2027-01-18",
+   "start": "18:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-swoip-20270118183000"
+  },
+  {
+   "key": "mumfit social",
+   "title": "MumFit Social",
+   "date": "2027-01-19",
+   "start": "10:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
+  },
+  {
+   "key": "mumfit preglates",
+   "title": "MumFit Preglates",
+   "date": "2027-01-21",
+   "start": "18:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-stwvd-20270121181500"
+  },
+  {
+   "key": "pilates",
+   "title": "Pilates",
+   "date": "2027-01-21",
+   "start": "19:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sjxws-20270121191500"
+  },
+  {
+   "key": "mumfit lift",
+   "title": "MumFit Lift",
+   "date": "2027-01-22",
+   "start": "10:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500"
+  },
+  {
+   "key": "mumfit lift+",
+   "title": "MumFit Lift+",
+   "date": "2027-01-22",
+   "start": "11:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
+  },
+  {
+   "key": "mumfit pilates mum baby",
+   "title": "MumFit Pilates (Mum & Baby)",
+   "date": "2027-01-25",
+   "start": "09:45",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-slpo7-20270125094500"
+  },
+  {
+   "key": "women s hiit",
+   "title": "Women's HIIT",
+   "date": "2027-01-25",
+   "start": "18:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-swoip-20270125183000"
+  },
+  {
+   "key": "mumfit social",
+   "title": "MumFit Social",
+   "date": "2027-01-26",
+   "start": "10:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
+  },
+  {
+   "key": "mumfit lift",
+   "title": "MumFit Lift",
+   "date": "2027-01-29",
+   "start": "10:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500"
+  },
+  {
+   "key": "mumfit lift+",
+   "title": "MumFit Lift+",
+   "date": "2027-01-29",
+   "start": "11:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
+  },
+  {
+   "key": "mumfit social",
+   "title": "MumFit Social",
+   "date": "2027-02-02",
+   "start": "10:30",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
+  },
+  {
+   "key": "mumfit lift",
+   "title": "MumFit Lift",
+   "date": "2027-02-05",
+   "start": "10:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500"
+  },
+  {
+   "key": "mumfit lift+",
+   "title": "MumFit Lift+",
+   "date": "2027-02-05",
+   "start": "11:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   }
  ],
- "checked": "2026-11-27T15:17Z"
+ "checked": "2026-11-27T21:07Z"
 };
