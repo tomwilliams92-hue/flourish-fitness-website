@@ -97,7 +97,7 @@ window.FLOURISH_CLASSES = {
    "weekday": "Friday",
    "start": "10:15",
    "minutes": 45,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261127101500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261204101500",
    "end": "11:00",
    "venue": "Talargoch Trading Estate",
    "street": "Meliden Road, Dyserth",
@@ -119,14 +119,14 @@ window.FLOURISH_CLASSES = {
    "weekday": "Friday",
    "start": "11:15",
    "minutes": 50,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261127111500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261204111500",
    "end": "12:05",
    "venue": "Talargoch Trading Estate",
    "street": "Meliden Road, Dyserth",
    "town": "Rhyl",
    "postcode": "LL18 6DJ",
    "payg": null,
-   "block": 20.9,
+   "block": 11.4,
    "description": [
     "MumFit Lift+ is a 4 Week Postnatal Small group PT(Bring Baby or Come Solo!)"
    ],
@@ -136,14 +136,6 @@ window.FLOURISH_CLASSES = {
   }
  ],
  "sessions": [
-  {
-   "key": "mumfit lift+",
-   "title": "MumFit Lift+",
-   "date": "2026-11-27",
-   "start": "11:15",
-   "soldOut": false,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261127111500"
-  },
   {
    "key": "women s hiit",
    "title": "Women's HIIT",
@@ -182,7 +174,7 @@ window.FLOURISH_CLASSES = {
    "date": "2026-12-04",
    "start": "10:15",
    "soldOut": true,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261127101500"
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261204101500"
   },
   {
    "key": "mumfit lift+",
@@ -190,7 +182,7 @@ window.FLOURISH_CLASSES = {
    "date": "2026-12-04",
    "start": "11:15",
    "soldOut": false,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261127111500"
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261204111500"
   },
   {
    "key": "women s hiit",
@@ -209,5 +201,5 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000"
   }
  ],
- "checked": "2026-11-27T10:15Z"
+ "checked": "2026-11-27T15:17Z"
 };
