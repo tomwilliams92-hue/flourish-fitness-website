@@ -60,7 +60,7 @@ window.FLOURISH_CLASSES = {
    "town": "Abergele",
    "postcode": "LL22 7SH",
    "payg": 8.5,
-   "block": 8.0,
+   "block": null,
    "description": [
     "Join us for a calm, welcoming, and supportive class designed especially for expectant mums. MumFit Preglates combines safe and effective prenatal exercises with the gentle flow of Pilates to help you stay strong, mobile, and connected during pregnancy."
    ],
@@ -82,7 +82,7 @@ window.FLOURISH_CLASSES = {
    "town": "Abergele",
    "postcode": "LL22 7SH",
    "payg": 8.5,
-   "block": 8.0,
+   "block": null,
    "description": [
     "Join us for a calming Pilates class designed to restore both body and mind. This gentle session is perfect for all levels – no previous Pilates experience is required."
    ],
@@ -136,14 +136,6 @@ window.FLOURISH_CLASSES = {
   }
  ],
  "sessions": [
-  {
-   "key": "mumfit lift",
-   "title": "MumFit Lift",
-   "date": "2026-11-27",
-   "start": "10:15",
-   "soldOut": true,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261127101500"
-  },
   {
    "key": "mumfit lift+",
    "title": "MumFit Lift+",
@@ -217,5 +209,5 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000"
   }
  ],
- "checked": "2026-11-26T21:56Z"
+ "checked": "2026-11-27T10:15Z"
 };
