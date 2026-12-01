@@ -9,14 +9,14 @@ window.FLOURISH_CLASSES = {
    "weekday": "Monday",
    "start": "18:30",
    "minutes": 45,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sb89c-20261130183000",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sb89c-20261207183000",
    "end": "19:15",
    "venue": "Yr Hen Ysgol",
    "street": "Market Street",
    "town": "Abergele",
    "postcode": "LL22 7BP",
    "payg": 7.0,
-   "block": 12.5,
+   "block": 6.5,
    "description": [
     "Join us on a Monday evening for Women’s HIIT – a high-energy, feel-good fitness class designed Whether you're returning to fitness or looking to build strength in a supportive environment, this class is for you."
    ],
@@ -159,14 +159,6 @@ window.FLOURISH_CLASSES = {
  ],
  "sessions": [
   {
-   "key": "women s hiit",
-   "title": "Women's HIIT",
-   "date": "2026-11-30",
-   "start": "18:30",
-   "soldOut": false,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sb89c-20261130183000"
-  },
-  {
    "key": "mumfit social",
    "title": "MumFit Social",
    "date": "2026-12-01",
@@ -251,7 +243,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-08",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -299,7 +291,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-15",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -347,7 +339,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-22",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -375,6 +367,14 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000"
   },
   {
+   "key": "mumfit preglates",
+   "title": "MumFit Preglates",
+   "date": "2027-01-28",
+   "start": "18:15",
+   "soldOut": false,
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-stwvd-20270128181500"
+  },
+  {
    "key": "mumfit lift",
    "title": "MumFit Lift",
    "date": "2027-01-29",
@@ -387,7 +387,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-29",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -411,9 +411,9 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-02-05",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   }
  ],
- "checked": "2026-11-27T21:07Z"
+ "checked": "2026-12-01T08:35Z"
 };
