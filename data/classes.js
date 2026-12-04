@@ -171,7 +171,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2026-12-04",
    "start": "11:15",
-   "soldOut": false,
+   "soldOut": true,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261204111500"
   },
   {
@@ -219,7 +219,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-08",
    "start": "11:15",
-   "soldOut": true,
+   "soldOut": false,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -267,7 +267,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-15",
    "start": "11:15",
-   "soldOut": true,
+   "soldOut": false,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -315,7 +315,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-22",
    "start": "11:15",
-   "soldOut": true,
+   "soldOut": false,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -371,7 +371,7 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-01-29",
    "start": "11:15",
-   "soldOut": true,
+   "soldOut": false,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   },
   {
@@ -403,9 +403,9 @@ window.FLOURISH_CLASSES = {
    "title": "MumFit Lift+",
    "date": "2027-02-05",
    "start": "11:15",
-   "soldOut": true,
+   "soldOut": false,
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   }
  ],
- "checked": "2026-12-04T02:40Z"
+ "checked": "2026-12-04T09:12Z"
 };
