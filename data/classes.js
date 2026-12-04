@@ -97,16 +97,16 @@ window.FLOURISH_CLASSES = {
    "weekday": "Friday",
    "start": "10:15",
    "minutes": 45,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261204101500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500",
    "end": "11:00",
    "venue": "Talargoch Trading Estate",
    "street": "Meliden Road, Dyserth",
    "town": "Rhyl",
    "postcode": "LL18 6DJ",
    "payg": null,
-   "block": 30.5,
+   "block": 38.5,
    "description": [
-    "MumFit Lift – 4 Week Postnatal Fitness Block (Bring Baby or Come Solo!)"
+    "MumFit Lift – 5 Week Postnatal Fitness Block (Bring Baby or Come Solo!)"
    ],
    "blockOnly": true,
    "free": false,
@@ -119,16 +119,16 @@ window.FLOURISH_CLASSES = {
    "weekday": "Friday",
    "start": "11:15",
    "minutes": 50,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261204111500",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500",
    "end": "12:05",
    "venue": "Talargoch Trading Estate",
    "street": "Meliden Road, Dyserth",
    "town": "Rhyl",
    "postcode": "LL18 6DJ",
    "payg": null,
-   "block": 11.4,
+   "block": 48.0,
    "description": [
-    "MumFit Lift+ is a 4 Week Postnatal Small group PT(Bring Baby or Come Solo!)"
+    "MumFit Lift+ is a 5 Week Postnatal Small group PT(Bring Baby or Come Solo!)"
    ],
    "blockOnly": true,
    "free": false,
@@ -158,22 +158,6 @@ window.FLOURISH_CLASSES = {
   }
  ],
  "sessions": [
-  {
-   "key": "mumfit lift",
-   "title": "MumFit Lift",
-   "date": "2026-12-04",
-   "start": "10:15",
-   "soldOut": true,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s44xu-20261204101500"
-  },
-  {
-   "key": "mumfit lift+",
-   "title": "MumFit Lift+",
-   "date": "2026-12-04",
-   "start": "11:15",
-   "soldOut": true,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s3nww-20261204111500"
-  },
   {
    "key": "women s hiit",
    "title": "Women's HIIT",
@@ -407,5 +391,5 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   }
  ],
- "checked": "2026-12-04T09:12Z"
+ "checked": "2026-12-04T12:34Z"
 };
