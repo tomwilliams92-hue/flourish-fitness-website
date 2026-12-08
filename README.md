@@ -22,5 +22,4 @@ If Bookwhen ever changes its page layout, the script stops with an error and the
 
 - Google reviews: 5.0 from 21 reviews (checked 16.11.2026). The eight quotes are typed in; update the count in the hero badge and the reviews section when it changes.
 - Photos: from Amy's Instagram. `img/amy.jpg` is cropped from her "Hey, I'm Amy" post, with the overlay text removed from her hair.
-- Live preview: https://tomwilliams92-hue.github.io/flourish-fitness-website/
-- `noindex` is set in the page head while it's a preview. Remove it when the site goes live on its own domain.
+- Live at https://flourishfitnesswithamy.com (domain at Fasthosts in Tom's account; DNS = 4 GitHub A records + CNAME www → tomwilliams92-hue.github.io). The old github.io link redirects there.
