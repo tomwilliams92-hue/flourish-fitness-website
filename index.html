@@ -18,19 +18,213 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
+<!-- build:jsonld --><script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "HealthClub",
-  "name": "Flourish Fitness with Amy",
-  "url": "https://flourishfitnesswithamy.com/",
-  "image": "https://flourishfitnesswithamy.com/img/og.jpg",
-  "description": "Pregnancy, postnatal and women's fitness classes in Abergele and Dyserth, North Wales.",
-  "areaServed": ["Abergele", "Dyserth", "North Wales"],
-  "address": {"@type": "PostalAddress", "streetAddress": "Yr Hen Ysgol, Market Street", "addressLocality": "Abergele", "postalCode": "LL22 7BP", "addressCountry": "GB"},
-  "sameAs": ["https://www.instagram.com/flourishfitnesswithamy/", "https://www.facebook.com/profile.php?id=61575793805490", "https://bookwhen.com/flourishfitnesswithamy"]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://flourishfitnesswithamy.com/#website",
+   "url": "https://flourishfitnesswithamy.com/",
+   "name": "Flourish Fitness with Amy",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://flourishfitnesswithamy.com/#business"
+   }
+  },
+  {
+   "@type": "HealthClub",
+   "@id": "https://flourishfitnesswithamy.com/#business",
+   "name": "Flourish Fitness with Amy",
+   "url": "https://flourishfitnesswithamy.com/",
+   "image": "https://flourishfitnesswithamy.com/img/og.jpg",
+   "logo": "https://flourishfitnesswithamy.com/img/mark.png",
+   "description": "Pregnancy, postnatal and women's fitness classes in Abergele and Dyserth, North Wales, run by Amy, a Level 3 personal trainer and pre and postnatal specialist.",
+   "areaServed": [
+    "Abergele",
+    "Dyserth",
+    "Rhyl",
+    "Prestatyn",
+    "Conwy County",
+    "Denbighshire"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Yr Hen Ysgol, Market Street",
+    "addressLocality": "Abergele",
+    "postalCode": "LL22 7BP",
+    "addressCountry": "GB"
+   },
+   "sameAs": [
+    "https://www.instagram.com/flourishfitnesswithamy/",
+    "https://www.facebook.com/profile.php?id=61575793805490",
+    "https://bookwhen.com/flourishfitnesswithamy"
+   ],
+   "founder": {
+    "@id": "https://flourishfitnesswithamy.com/#amy"
+   },
+   "location": [
+    {
+     "@type": "Place",
+     "name": "Yr Hen Ysgol",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abergele",
+      "postalCode": "LL22 7BP",
+      "addressCountry": "GB",
+      "streetAddress": "Market Street"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "StudiOMG",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abergele",
+      "postalCode": "LL22 7SH",
+      "addressCountry": "GB",
+      "streetAddress": "StudiOMG 1 Former JPW Builders Yard Water Street"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Talargoch Trading Estate",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rhyl",
+      "postalCode": "LL18 6DJ",
+      "addressCountry": "GB",
+      "streetAddress": "Meliden Road, Dyserth"
+     }
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Classes",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pregnancy Pilates",
+       "url": "https://flourishfitnesswithamy.com/pregnancy-pilates/",
+       "description": "MumFit Preglates is a Pilates-based pregnancy class in Abergele for every stage of pregnancy, with core and pelvic floor work, stretching and relaxation."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Postnatal classes",
+       "url": "https://flourishfitnesswithamy.com/postnatal-classes/",
+       "description": "Postnatal fitness classes in Abergele and Dyserth that you can bring your baby to: MumFit Social, MumFit Lift and MumFit Lift+. From 6 weeks after birth."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pilates",
+       "url": "https://flourishfitnesswithamy.com/pilates/",
+       "description": "Pilates classes in Abergele for every level, including complete beginners, plus seated Chair Pilates. Taught by Amy, a Level 3 Pilates instructor."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Women's HIIT",
+       "url": "https://flourishfitnesswithamy.com/womens-hiit/",
+       "description": "A women's HIIT class in Abergele for every fitness level: intervals, core work and a cool-down stretch. Baby-free time for you, with a Level 3 personal trainer."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://flourishfitnesswithamy.com/#amy",
+   "name": "Amy",
+   "image": "https://flourishfitnesswithamy.com/img/amy.jpg",
+   "jobTitle": "Personal trainer and pre and postnatal fitness specialist",
+   "worksFor": {
+    "@id": "https://flourishfitnesswithamy.com/#business"
+   },
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Level 3 Personal Trainer",
+     "credentialCategory": "Level 3 qualification"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Level 3 Pre and Postnatal Specialist",
+     "credentialCategory": "Level 3 qualification"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Level 3 Pilates Instructor",
+     "credentialCategory": "Level 3 qualification"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://flourishfitnesswithamy.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When can I start after having my baby?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From 6 weeks after birth, or 8 to 10 weeks after a C-section, once you feel ready to exercise again. Go at whatever pace feels right for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which classes can my baby come to?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "MumFit Social (babies up to 3), MumFit Lift and MumFit Lift+. Bring a car seat, pram or blanket for them. Women's HIIT is baby-free, so it's an hour for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I'm pregnant. Can I join?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, MumFit Preglates is for every stage of pregnancy. Please don't come if a healthcare professional has told you not to exercise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I've never done Pilates. Is that OK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Thursday Pilates suits complete beginners as well as people who've done it before."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I bring?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A water bottle and clothes you can move in. For Pilates, a pillow and blanket for the relaxation if you'd like. Let Amy know about any injuries before your first class."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get a refund or swap my place?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bookings can't be refunded or transferred to someone else."
+     }
+    }
+   ]
+  }
+ ]
 }
-</script>
+</script><!-- /build:jsonld -->
 <style>
 :root{
   --navy:#102C51; --navy-2:#1b3d6b; --cream:#F5E9DB; --paper:#FBF7F1; --tan:#E6CAA3;
@@ -219,8 +413,8 @@ ul.soc a{position:relative;z-index:1;display:flex;align-items:center;justify-con
 .soc .tooltip{position:absolute;top:0;font-size:14px;line-height:1;white-space:nowrap;background:var(--white);color:var(--white);padding:5px 8px;border-radius:5px;box-shadow:0 10px 10px rgba(0,0,0,.1);opacity:0;pointer-events:none;transition:all .3s cubic-bezier(.68,-.55,.265,1.55)}
 .soc .tooltip::before{position:absolute;content:"";height:8px;width:8px;background:var(--white);bottom:-3px;left:50%;transform:translate(-50%) rotate(45deg);transition:all .3s cubic-bezier(.68,-.55,.265,1.55)}
 .soc a:hover .tooltip,.soc a:focus-visible .tooltip{top:-38px;opacity:1;text-shadow:0 -1px 0 rgba(0,0,0,.1)}
-.soc .facebook:hover,.soc .facebook:hover .tooltip,.soc .facebook:hover .tooltip::before,.soc .facebook:focus-visible,.soc .facebook:focus-visible .tooltip,.soc .facebook:focus-visible .tooltip::before{background:#1877f2;color:#fff}
-.soc .instagram:hover,.soc .instagram:hover .tooltip,.soc .instagram:hover .tooltip::before,.soc .instagram:focus-visible,.soc .instagram:focus-visible .tooltip,.soc .instagram:focus-visible .tooltip::before{background:#e4405f;color:#fff}
+.soc .facebook:hover,.soc .facebook:hover .tooltip,.soc .facebook:hover .tooltip::before,.soc .facebook:focus-visible,.soc .facebook:focus-visible .tooltip,.soc .facebook:focus-visible .tooltip::before{background:#1466d8;color:#fff}
+.soc .instagram:hover,.soc .instagram:hover .tooltip,.soc .instagram:hover .tooltip::before,.soc .instagram:focus-visible,.soc .instagram:focus-visible .tooltip,.soc .instagram:focus-visible .tooltip::before{background:#d62976;color:#fff}
 .hero .soc{margin-top:24px}
 .foot .soc-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
@@ -302,6 +496,39 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
   .rv-track{grid-auto-columns:calc((100% - 32px)/3);-webkit-mask:none;mask:none}
   .rv-arr{display:grid}
 }
+
+/* class pages and links to them */
+.special:empty{display:none}
+.more-classes{margin-top:48px;display:grid;gap:16px}
+.more-classes h3{font-size:1.125rem}
+.more-classes ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media (min-width:700px){.more-classes ul{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.more-classes ul{grid-template-columns:repeat(4,1fr)}}
+.more-classes a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--navy);font-weight:500;text-decoration:none;transition:background .2s ease-out,border-color .2s ease-out}
+.more-classes a:hover{background:var(--cream);border-color:var(--tan)}
+.more-classes a .i{transition:transform .2s ease-out}
+.more-classes a:hover .i{transform:translateX(3px)}
+footer .foot-pages{flex-basis:100%;display:flex;flex-wrap:wrap;gap:0 24px;padding-top:16px;border-top:1px solid var(--line-2)}
+.crumbs{font-size:.875rem;color:var(--muted);margin-bottom:16px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.crumbs li + li::before{content:"›";margin-right:8px}
+.crumbs a{color:var(--muted)}
+.page-hero .hero-main{max-width:46em}
+.page-hero{padding-bottom:40px}
+@media (min-width:900px){.page-hero{padding:64px 0}}
+.prose{max-width:40em}
+.prose h2{font-size:clamp(1.375rem,3vw,1.75rem);margin:48px 0 12px}
+.prose h2:first-child{margin-top:0}
+.prose p + p,.prose p + ul,.prose ul + p{margin-top:16px}
+.prose ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.quote{margin:48px 0 0;max-width:40em;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.quote blockquote{margin:0;font-size:1.0625rem;line-height:1.55}
+.quote figcaption{margin-top:12px;color:var(--muted);font-size:.9375rem}
+@media (min-width:1000px){.prose-grid{display:grid;grid-template-columns:minmax(0,40em) minmax(280px,1fr);gap:48px;align-items:start}.prose-grid .quote{margin:0;position:sticky;top:96px}}
+.page-about .about-grid{max-width:900px}
+.page-about .about-photo{max-width:280px}
+@media (min-width:900px){.page-about .about-grid{grid-template-columns:280px 1fr;gap:48px}}
+.page-venue .venues{max-width:420px}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -388,9 +615,17 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
       <p>Most classes last 45 minutes to an hour. You can pay as you go or book a block of weeks on Bookwhen, which works out cheaper.</p>
     </div>
 
-    <div id="class-groups">
-      <p class="loadfail">The class list comes from Amy's Bookwhen page. <a href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">See all classes on Bookwhen</a>.</p>
-    </div>
+    <div id="class-groups"><!-- build:classes --><div class="group g-pregnancy"><div class="group-head"><h3>During pregnancy</h3><p>From your first trimester to your due date.</p></div><article class="card g-pregnancy wide"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-pram"/></svg></span><div><h3>MumFit Preglates</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Thursdays, 6.15pm to 7pm</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>StudiOMG, Water Street, Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Pregnancy · All trimesters</span></li></ul><p class="desc">Pilates-based pregnancy class. A gentle warm-up, pregnancy-safe Pilates moves, core and pelvic floor work, then a deep stretch and guided relaxation. Every exercise can be adapted, from your first trimester to your due date. Lots of the mums who meet here stay friends once their babies arrive.</p><p class="note"><svg class="i" aria-hidden="true"><use href="#i-info"/></svg><span>If a healthcare professional has advised you not to exercise during your pregnancy, please don't come to this class.</span></p><div class="card-foot"><p class="price">£8.50 <span>per class, or book a block</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-stwvd-20270114181500" target="_blank" rel="noopener" aria-label="Book now: MumFit Preglates">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article></div><div class="group g-baby"><div class="group-head"><h3>With your baby</h3><p>Bring your baby along, from 6 weeks after birth.</p></div><div class="cards"><article class="card g-baby"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-cuppa"/></svg></span><div><h3>MumFit Social</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Tuesdays, 10.30am to 11.30am</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Yr Hen Ysgol, Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Babies 0 to 3 · From 6 weeks postnatal</span></li></ul><p class="desc">A 45-minute workout with a different theme each week, then a free hot drink and a catch-up with other mums. Postnatal-safe moves, including core and pelvic floor. Baby chairs, toys and room for prams.</p><div class="card-foot"><p class="price">£9.50 <span>per class, or book a block</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000" target="_blank" rel="noopener" aria-label="Book now: MumFit Social">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article><article class="card g-baby"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-footprints"/></svg></span><div><h3>Sensory Steps</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Tuesdays, 1.30pm</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Parents and babies · With Babi Actif</span></li></ul><p class="desc">A free session for parents and babies, run with Babi Actif.</p><div class="card-foot"><p class="price">Free<span>with Babi Actif</span></p><span class="nobook"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ask Babi Actif for a space</span></div></div></article><article class="card g-baby"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-dumbbell"/></svg></span><div><h3>MumFit Lift</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Fridays, 10.15am to 11am</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Thryv Fit, Dyserth</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Babies welcome · From 6 weeks postnatal</span></li></ul><p class="desc">Postnatal strength training in a proper gym, with the whole gym to ourselves. Bring your baby (Amy brings toys and a pop-up playpen) or come on your own if you have childcare.</p><div class="card-foot"><p class="price">Block booking <span>pay for the block up front</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-sucqv-20270108101500" target="_blank" rel="noopener" aria-label="Book now: MumFit Lift">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article><article class="card g-baby"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-pram"/></svg></span><div><h3>MumFit Lift+</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Fridays, 11.15am to 12.05pm</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Thryv Fit, Dyserth</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Max 5 people · Babies welcome</span></li></ul><p class="desc">Small-group personal training for five people at most. More time on lifting technique, and a session shaped around you. Babies welcome, or come solo.</p><div class="card-foot"><p class="price">Block booking <span>pay for the block up front</span></p><p class="full"><b>Fully booked</b><a href="https://ig.me/m/flourishfitnesswithamy" target="_blank" rel="noopener">Message Amy</a> to join the waiting list.</p></div></div></article></div></div><div class="group g-you"><div class="group-head"><h3>Just for you</h3><p>Baby-free classes: an hour for you.</p></div><div class="cards three"><article class="card g-you"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><div><h3>Women's HIIT</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Mondays, 6.30pm to 7.15pm</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Yr Hen Ysgol, Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>All levels · Baby-free</span></li></ul><p class="desc">High-energy interval training to get your heart pumping, core strength work and a cool-down stretch. Suits every fitness level, whether you're returning to exercise or building strength.</p><div class="card-foot"><p class="price">£7 <span>per class, or book a block</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-swoip-20270104183000" target="_blank" rel="noopener" aria-label="Book now: Women's HIIT">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article><article class="card g-you"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-chair"/></svg></span><div><h3>Chair Pilates</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Tuesdays, 9.30am</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Yr Hen Ysgol, Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Seated</span></li></ul><p class="desc">Pilates done seated on a chair, using resistance bands. A gentle way to keep strong and mobile.</p><div class="card-foot"><p class="price">Pay on the day<span>per class</span></p><span class="nobook"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Just turn up, no booking</span></div></div></article><article class="card g-you"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-pilates"/></svg></span><div><h3>Pilates</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Thursdays, 7.15pm to 8pm</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>StudiOMG, Water Street, Abergele</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Beginners welcome</span></li></ul><p class="desc">A calm class for posture, strength and flexibility, finished with a guided relaxation. No Pilates experience needed. Bring a pillow and blanket for the relaxation if you like.</p><div class="card-foot"><p class="price">£8.50 <span>per class, or book a block</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-sjxws-20270114191500" target="_blank" rel="noopener" aria-label="Book now: Pilates">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article></div></div><!-- /build:classes --></div>
+
+    <nav class="more-classes" aria-labelledby="more-h">
+      <h3 id="more-h">More about each class</h3>
+      <ul>
+        <li><a href="/pregnancy-pilates/">Pregnancy Pilates<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/postnatal-classes/">Postnatal classes<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/pilates/">Pilates<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/womens-hiit/">Women's HIIT<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </nav>
 
     <div class="photos">
       <figure><picture><source srcset="img/lift-carrier.webp" type="image/webp"><img src="img/lift-carrier.jpg" alt="A mum lifting dumbbells with her baby in a carrier at MumFit Lift" width="900" height="902" loading="lazy"></picture></figure>
@@ -407,11 +642,9 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
       <h2>Coming up</h2>
       <p>The next two weeks, straight from Amy's Bookwhen.</p>
     </div>
-    <div id="special" class="special"></div>
-    <div id="coming" class="days">
-      <p class="loadfail">See the dates on <a href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">Amy's Bookwhen page</a>.</p>
-    </div>
-    <p class="extras" id="extras-note"></p>
+    <div id="special" class="special"><!-- build:special --><article class="card g-special"><div class="card-band"><span class="ci"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></span><div><span class="kick">Special event</span><h3>MumFit Pilates (Mum &amp; Baby)</h3></div></div><div class="card-body"><ul class="meta"><li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span class="when">Monday 25 January, 9.45am to 10.45am</span></li><li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>The Studio Arts Collective, Prestatyn</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Mum and baby</span></li></ul><p class="desc">A gentle, low-impact Pilates session designed to help you rebuild strength after having a baby, reconnect with your body and safely get moving again.</p><div class="card-foot"><p class="price">£8.90 <span>per person</span></p><a class="btn btn-primary btn-book" href="https://bookwhen.com/flourishfitnesswithamy/e/ev-slpo7-20270125094500" target="_blank" rel="noopener" aria-label="Book now: MumFit Pilates (Mum &amp; Baby)">Book now<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></article><!-- /build:special --></div>
+    <div id="coming" class="days"><!-- build:coming --><div class="day"><h3>Tuesday 15 December</h3><div class="sess g-baby"><span class="t">10.30am</span><span class="n">MumFit Social</span><span class="v">Yr Hen Ysgol, Abergele</span><span class="s"><span class="pill out">Fully booked</span></span></div></div><!-- /build:coming --></div>
+    <p class="extras" id="extras-note"><!-- build:extras -->Also every week, without booking on Bookwhen: Chair Pilates (Tuesdays, 9.30am) and Sensory Steps (Tuesdays, 1.30pm).<!-- /build:extras --></p>
     <p class="tt-foot">If a class is full, message Amy and she'll put you on the waiting list.</p>
     <div class="actions tt-actions">
       <a class="btn btn-primary" href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">See every date on Bookwhen</a>
@@ -470,7 +703,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
           <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Market Street, Abergele LL22 7BP</address><span class="sub">The community centre next to the library.</span></span></li>
           <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free 2-hour parking in the library car park, or 3 hours at Tesco across the road.</span></li>
         </ul>
-        <div class="here"></div>
+        <div class="here"><!-- build:here-LL22-7BP --><span class="lbl">Classes here</span><div class="chips"><span class="chip g-you">Women's HIIT</span><span class="chip g-you">Chair Pilates</span><span class="chip g-baby">MumFit Social</span></div><!-- /build:here-LL22-7BP --></div>
         <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Yr+Hen+Ysgol+Market+Street+Abergele+LL22+7BP" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
       <div class="venue" data-postcode="LL22 7SH">
@@ -480,7 +713,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
           <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Water Street, Abergele LL22 7SH</address></span></li>
           <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free parking in the Water Street car park, across the road.</span></li>
         </ul>
-        <div class="here"></div>
+        <div class="here"><!-- build:here-LL22-7SH --><span class="lbl">Classes here</span><div class="chips"><span class="chip g-pregnancy">MumFit Preglates</span><span class="chip g-you">Pilates</span></div><!-- /build:here-LL22-7SH --></div>
         <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=StudiOMG+Water+Street+Abergele+LL22+7SH" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
       <div class="venue" data-postcode="LL18 6DJ">
@@ -490,7 +723,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
           <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Unit 4-5, Talargoch Trading Estate, Meliden Road, Dyserth LL18 6DJ</address><span class="sub">The old Fitness Academy: first left as you turn in by the containers.</span></span></li>
           <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free parking outside.</span></li>
         </ul>
-        <div class="here"></div>
+        <div class="here"><!-- build:here-LL18-6DJ --><span class="lbl">Classes here</span><div class="chips"><span class="chip g-baby">MumFit Lift</span><span class="chip g-baby">MumFit Lift+</span></div><!-- /build:here-LL18-6DJ --></div>
         <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Thryv+Fit+Talargoch+Trading+Estate+Dyserth+LL18+6DJ" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
     </div>
@@ -531,6 +764,12 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
         </ul>
       <nav aria-label="Booking"><a href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">Book on Bookwhen</a></nav>
     </div>
+    <nav class="foot-pages" aria-label="Classes">
+      <a href="/pregnancy-pilates/">Pregnancy Pilates</a>
+      <a href="/postnatal-classes/">Postnatal classes</a>
+      <a href="/pilates/">Pilates</a>
+      <a href="/womens-hiit/">Women's HIIT</a>
+    </nav>
   </div>
 </footer>
 
