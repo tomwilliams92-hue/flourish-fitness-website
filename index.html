@@ -211,6 +211,18 @@ header .btn{min-height:44px;padding:0 16px}
 .book .btn-ghost{color:var(--white);box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .7)}
 .book .btn-ghost:hover{background:var(--white);color:var(--navy)}
 
+/* From Uiverse.io by david-mohseni - https://uiverse.io/david-mohseni/brave-shrimp-86
+   MIT License, Copyright (c) david-mohseni (David Mohseni)
+   Adapted: scoped to .soc, links instead of list items, site font and navy, Twitter dropped (Amy has no account). */
+.soc{display:flex;gap:16px;list-style:none;margin:0;padding:0}
+ul.soc a{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:var(--white);color:var(--navy);font-size:18px;box-shadow:0 10px 10px rgba(0,0,0,.1);text-decoration:none;transition:all .2s cubic-bezier(.68,-.55,.265,1.55)}
+.soc .tooltip{position:absolute;top:0;font-size:14px;line-height:1;white-space:nowrap;background:var(--white);color:var(--white);padding:5px 8px;border-radius:5px;box-shadow:0 10px 10px rgba(0,0,0,.1);opacity:0;pointer-events:none;transition:all .3s cubic-bezier(.68,-.55,.265,1.55)}
+.soc .tooltip::before{position:absolute;content:"";height:8px;width:8px;background:var(--white);bottom:-3px;left:50%;transform:translate(-50%) rotate(45deg);transition:all .3s cubic-bezier(.68,-.55,.265,1.55)}
+.soc a:hover .tooltip,.soc a:focus-visible .tooltip{top:-38px;opacity:1;text-shadow:0 -1px 0 rgba(0,0,0,.1)}
+.soc .facebook:hover,.soc .facebook:hover .tooltip,.soc .facebook:hover .tooltip::before,.soc .facebook:focus-visible,.soc .facebook:focus-visible .tooltip,.soc .facebook:focus-visible .tooltip::before{background:#1877f2;color:#fff}
+.soc .instagram:hover,.soc .instagram:hover .tooltip,.soc .instagram:hover .tooltip::before,.soc .instagram:focus-visible,.soc .instagram:focus-visible .tooltip,.soc .instagram:focus-visible .tooltip::before{background:#e4405f;color:#fff}
+.hero .soc{margin-top:24px}
+.foot .soc-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
 .foot{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 .foot .fb{display:flex;align-items:center;gap:12px}
@@ -342,6 +354,11 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
         <a class="btn btn-primary" href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">Book a class</a>
         <a class="btn btn-ghost" href="#timetable">See the timetable</a>
       </div>
+      <!-- From Uiverse.io by david-mohseni - https://uiverse.io/david-mohseni/brave-shrimp-86 | MIT License, Copyright (c) david-mohseni (David Mohseni) -->
+      <ul class="soc" aria-label="Follow Amy">
+        <li><a class="instagram" href="https://www.instagram.com/flourishfitnesswithamy/" target="_blank" rel="noopener" aria-label="Instagram"><span class="tooltip" aria-hidden="true">Instagram</span><svg xmlns="http://www.w3.org/2000/svg" height="1.2em" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.990 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.990 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.240.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.470 2.470 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.390-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.480 2.480 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.920.96.96 0 0 0 0-1.920zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg></a></li>
+        <li><a class="facebook" href="https://www.facebook.com/profile.php?id=61575793805490" target="_blank" rel="noopener" aria-label="Facebook"><span class="tooltip" aria-hidden="true">Facebook</span><svg viewBox="0 0 320 512" height="1.2em" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.720v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a></li>
+      </ul>
     </div>
     <div class="hero-side">
       <ul class="facts">
@@ -506,11 +523,14 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
 <footer>
   <div class="wrap foot">
     <div class="fb"><img src="img/mark.svg" alt="" width="32" height="28"><p>Flourish Fitness with Amy · Abergele and Dyserth, North Wales</p></div>
-    <nav aria-label="Social">
-      <a href="https://www.instagram.com/flourishfitnesswithamy/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/profile.php?id=61575793805490" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">Bookwhen</a>
-    </nav>
+    <div class="soc-row">
+      <!-- From Uiverse.io by david-mohseni - https://uiverse.io/david-mohseni/brave-shrimp-86 | MIT License, Copyright (c) david-mohseni (David Mohseni) -->
+        <ul class="soc" aria-label="Follow Amy">
+          <li><a class="instagram" href="https://www.instagram.com/flourishfitnesswithamy/" target="_blank" rel="noopener" aria-label="Instagram"><span class="tooltip" aria-hidden="true">Instagram</span><svg xmlns="http://www.w3.org/2000/svg" height="1.2em" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.990 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.990 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.240.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.470 2.470 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.390-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.480 2.480 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.920.96.96 0 0 0 0-1.920zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg></a></li>
+          <li><a class="facebook" href="https://www.facebook.com/profile.php?id=61575793805490" target="_blank" rel="noopener" aria-label="Facebook"><span class="tooltip" aria-hidden="true">Facebook</span><svg viewBox="0 0 320 512" height="1.2em" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.720v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a></li>
+        </ul>
+      <nav aria-label="Booking"><a href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">Book on Bookwhen</a></nav>
+    </div>
   </div>
 </footer>
 
