@@ -12,7 +12,8 @@
 <meta property="og:url" content="https://flourishfitnesswithamy.com/">
 <meta property="og:image" content="https://flourishfitnesswithamy.com/img/og.jpg">
 <meta name="theme-color" content="#102C51">
-<link rel="icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/apple-touch-icon.png" sizes="180x180" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,117 +34,132 @@
 <style>
 :root{
   --navy:#102C51; --navy-2:#1b3d6b; --cream:#F5E9DB; --paper:#FBF7F1; --tan:#E6CAA3;
-  --ink:#16202f; --muted:#556072; --line:#e7dccd; --white:#fff;
-  --r:14px; --max:1120px;
+  --ink:#16202f; --muted:#4a5467; --line:rgb(16 44 81 / .12); --line-2:rgb(16 44 81 / .07); --white:#fff;
+  --r:16px; --max:1120px;
+  /* one soft colour per class group */
+  --sage:#3f6b5a; --sage-bg:#E4EEE7; --pink:#a3456a; --pink-bg:#F8E5EC; --blue:#2c5b8f; --blue-bg:#E3ECF6;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--navy)}
 h1,h2,h3{color:var(--navy);line-height:1.15;margin:0;font-weight:600;letter-spacing:-.01em}
-h1{font-size:clamp(2.1rem,5.4vw,3.4rem)}
-h2{font-size:clamp(1.7rem,3.6vw,2.3rem)}
+h1{font-size:clamp(1.75rem,5.4vw,3.4rem)}
+h2{font-size:clamp(1.5rem,3.6vw,2.3rem)}
 h3{font-size:1.25rem}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
-@media (min-width:700px){.wrap{padding:0 28px}}
-section{padding:64px 0}
-@media (min-width:900px){section{padding:88px 0}}
-.lead{font-size:1.15rem;color:var(--muted);max-width:40em}
-.section-head{display:grid;gap:12px;margin-bottom:32px;max-width:46em}
+@media (min-width:700px){.wrap{padding:0 32px}}
+section{padding:40px 0}
+@media (min-width:900px){section{padding:96px 0}}
+.lead{font-size:1.125rem;color:var(--muted);max-width:40em}
+.section-head{display:grid;gap:8px;margin-bottom:24px;max-width:46em}
+@media (min-width:700px){.section-head{gap:12px;margin-bottom:32px}}
 .section-head p{color:var(--muted)}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:500 1rem/1 "Jost",sans-serif;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:500 1rem/1 "Jost",sans-serif;text-decoration:none;transition:background .2s ease-out,color .2s ease-out,transform .2s ease-out}
 .btn:active{transform:translateY(1px)}
 .btn-primary{background:var(--navy);color:var(--white)}
 .btn-primary:hover{background:var(--navy-2)}
 .btn-ghost{color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
 .btn-ghost:hover{background:var(--navy);color:var(--white)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
+.btn .i{width:18px;height:18px;stroke-width:2}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
 
 /* header */
-header{position:sticky;top:0;z-index:10;background:rgba(251,247,241,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:600;font-size:1.05rem;white-space:nowrap}
-.brand img{width:40px;height:auto;mix-blend-mode:multiply}
-.brand span{font-weight:400;color:var(--muted)}
-nav.links{display:none;gap:26px}
+header{position:sticky;top:0;z-index:10;background:rgb(251 247 241 / .94);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line-2)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);white-space:nowrap;min-height:48px}
+.brand img{width:48px;height:42px}
+.brand .bt{display:grid;line-height:1.1}
+.brand b{font-weight:600;font-size:1.125rem;letter-spacing:-.01em}
+.brand small{font-weight:400;font-size:.8125rem;color:var(--muted)}
+nav.links{display:none;gap:32px}
 nav.links a{text-decoration:none;color:var(--ink);font-weight:500}
 nav.links a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
-header .btn{min-height:42px;padding:0 18px}
+header .btn{min-height:44px;padding:0 16px}
 @media (min-width:960px){nav.links{display:flex}}
-@media (max-width:420px){.brand span{display:none}}
+@media (max-width:359px){.brand small{display:none}}
 
 /* hero */
-.hero{padding:36px 0 56px}
+.hero{padding:32px 0 48px}
 .hero-grid{display:grid;gap:32px;align-items:center}
-.hero h1{margin-bottom:18px}
-.hero .lead{margin-bottom:26px}
+.hero h1{margin-bottom:16px}
+.hero .lead{margin-bottom:24px}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.facts{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .hero-main{order:1}.hero-photo{order:2}.hero-side{order:3}
-.facts li{display:flex;gap:10px;align-items:flex-start}
-.facts svg{flex:none;margin-top:5px}
+.facts li{display:flex;gap:12px;align-items:flex-start}
+.facts svg{flex:none;margin-top:4px}
 .hero-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:var(--cream)}
 .hero-photo img{width:100%;height:100%;object-fit:cover}
-.rating{margin-top:14px;font-size:.95rem;color:var(--muted)}
 @media (min-width:900px){
-  .hero{padding:64px 0 88px}
-  .hero-grid{grid-template-columns:1.3fr 1fr;gap:40px 64px;align-items:end}
+  .hero{padding:64px 0 96px}
+  .hero-grid{grid-template-columns:1.3fr 1fr;gap:48px 64px;align-items:end}
   .hero-side{order:2}
   .hero-photo{order:3;grid-column:1 / -1;aspect-ratio:1568/735}
 }
 
-/* classes */
+/* classes: one colour per group */
 .classes{background:var(--white)}
-.group{margin-top:40px}
-.group:first-of-type{margin-top:0}
-.group > h3{font-size:1.05rem;font-weight:500;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.g-pregnancy{--g:var(--pink);--g-bg:var(--pink-bg)}
+.g-baby{--g:var(--pink);--g-bg:var(--pink-bg)}
+.g-special{--g:var(--blue);--g-bg:var(--blue-bg)}
+.g-you{--g:var(--sage);--g-bg:var(--sage-bg)}
+.group + .group{margin-top:48px}
+.group-head{display:grid;gap:4px;margin-bottom:16px}
+.group-head h3{font-size:1.25rem;display:flex;align-items:center;gap:12px}
+.group-head h3::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--g);flex:none}
+.group-head p{color:var(--muted);font-size:.9375rem;line-height:1.4;padding-left:24px}
 .cards{display:grid;gap:16px}
 @media (min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.cards.three{grid-template-columns:repeat(3,1fr)}}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:12px}
-.card .when{font-weight:500;color:var(--ink)}
-.card .where{color:var(--muted);font-size:.95rem;margin-top:-8px}
-.card p.desc{color:var(--ink)}
-.card .note{font-size:.92rem;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.tag{font-size:.85rem;padding:4px 10px;border-radius:999px;background:var(--cream);color:var(--navy)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card-band{background:var(--g-bg);padding:12px 16px;display:flex;align-items:center;gap:12px;min-height:56px}
+.card-band .ci{width:36px;height:36px;border-radius:50%;background:var(--white);color:var(--g);display:grid;place-items:center;flex:none}
+.card-band h3{font-size:1.125rem}
+.card-band .kick{display:block;font-size:.875rem;font-weight:600;color:var(--g)}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
+@media (min-width:700px){.card-band{padding:16px 24px;min-height:72px}.card-band .ci{width:40px;height:40px}.card-band h3{font-size:1.25rem}.card-body{padding:24px;gap:16px}}
+@media (max-width:699px){body{font-size:16px}.lead{font-size:1.0625rem}.price{font-size:1.125rem}.card .desc,.meta li{font-size:.9375rem;line-height:1.5}.card-body{gap:12px;padding:16px 16px 20px}}
+.meta{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.meta li{display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.meta .i{color:var(--g,var(--navy));margin-top:2px}
+.meta .when{font-weight:500}
+.card .desc{color:var(--ink)}
+.card-band .ci .i{width:24px;height:24px;stroke-width:1.6}
+.card .note{display:flex;gap:12px;align-items:flex-start;font-size:.875rem;line-height:1.5;color:var(--muted);background:var(--paper);border-radius:8px;padding:12px}
+.card .note .i{width:18px;height:18px;margin-top:1px;color:var(--g)}
+.card-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-2);display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+@media (max-width:699px){.card-foot{align-items:stretch}}
+.price{font-weight:600;color:var(--navy);font-size:1.125rem;line-height:1.3}
+.price span{display:block;font-weight:400;font-size:.875rem;color:var(--muted)}
+.btn-book{min-height:48px;padding:0 24px}
+.btn-book .i{transition:transform .2s ease-out}
+.btn-book:hover .i{transform:translateX(3px)}
+.nobook{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:999px;background:var(--g-bg);color:var(--ink);font-weight:500;font-size:.9375rem;text-align:center}
+.nobook .i{color:var(--g);width:18px;height:18px}
+.full{font-size:.9375rem;color:var(--muted)}
+.full b{color:var(--ink);font-weight:500;display:block}
 @media (min-width:860px){
-  .card.wide{display:grid;grid-template-columns:1fr 1.4fr;gap:10px 40px;align-items:start}
+  .card.wide .card-body{display:grid;grid-template-columns:1fr 1.3fr;grid-template-rows:auto 1fr;gap:16px 48px;align-items:start}
+  .card.wide .meta{grid-area:1 / 1}
+  .card.wide .card-foot{grid-area:2 / 1;margin-top:0}
+  .card.wide .desc{grid-area:1 / 2}
+  .card.wide .note{grid-area:2 / 2}
 }
-.card.wide .side,.card.wide .body{display:flex;flex-direction:column;gap:12px}
-.price{font-weight:600;color:var(--navy)}
-.price span{font-weight:400;color:var(--muted)}
 
-.photos{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:40px}
+.photos{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin-top:48px}
 .photos figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;background:var(--cream)}
 .photos figure:first-child{grid-column:1 / -1;aspect-ratio:16/10}
 .photos img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
 @media (min-width:800px){
-  .photos{grid-template-columns:repeat(3,1fr)}
+  .photos{grid-template-columns:repeat(3,1fr);gap:16px}
   .photos figure:first-child{grid-column:auto;aspect-ratio:1/1}
 }
-.extra{margin-top:28px;color:var(--muted)}
-
-/* timetable */
-.tt{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--white)}
-.tt-row{display:grid;grid-template-columns:5.2em 1fr;gap:4px 14px;padding:14px 18px;border-top:1px solid var(--line)}
-.tt-row:first-child{border-top:0}
-.tt-day{font-weight:600;color:var(--navy);grid-row:span 3}
-.tt-row > :not(.tt-day){grid-column:2}
-.tt-class{font-weight:500}
-.tt-class small{font-weight:400;color:var(--muted)}
-.tt-place{color:var(--muted);font-size:.95rem}
-.tt-time{font-variant-numeric:tabular-nums}
-@media (min-width:760px){
-  .tt-row{grid-template-columns:7em 9em 1fr 1fr;align-items:center}
-  .tt-day{grid-row:auto}
-  .tt-row > :not(.tt-day){grid-column:auto}
-}
-.tt-foot{margin-top:18px;color:var(--muted);max-width:46em}
 
 /* about */
 .about{background:var(--cream)}
@@ -151,84 +167,86 @@ header .btn{min-height:42px;padding:0 18px}
 .about-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:580/690;max-width:440px;width:100%;justify-self:center}
 .about-photo img{width:100%;height:100%;object-fit:cover}
 .about h2{margin-bottom:16px}
-.about p + p{margin-top:14px}
-.quals{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px}
-.quals li{display:flex;gap:10px;align-items:baseline}
+.about p + p{margin-top:16px}
+.quals{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:8px}
+.quals li{display:flex;gap:12px;align-items:baseline}
 .quals li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--navy);transform:translateY(-2px)}
 @media (min-width:900px){.about-grid{grid-template-columns:.9fr 1.1fr;gap:64px}}
 
-/* reviews */
-.reviews-grid{display:grid;gap:16px}
-@media (min-width:700px){.reviews-grid{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1000px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
-blockquote{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px}
-blockquote p{font-size:1.02rem}
-blockquote cite{font-style:normal;color:var(--muted);font-size:.95rem;margin-top:auto}
-.reviews-foot{margin-top:22px}
-
-/* venues + faq */
+/* venues and locations */
+.venues-sec{background:var(--white)}
 .venues{display:grid;gap:16px}
 @media (min-width:860px){.venues{grid-template-columns:repeat(3,1fr)}}
-.venue{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--white);display:flex;flex-direction:column;gap:10px}
-.venue address{font-style:normal;color:var(--muted)}
-.venue .uses{font-size:.95rem}
-.venue .here{font-weight:500}
-.venue .here:empty{display:none}
-.venue a{margin-top:auto;font-weight:500}
-.faq{display:grid;gap:0;margin-top:56px;border-top:1px solid var(--line)}
-.faq > div{padding:20px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.venue{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:var(--paper);display:flex;flex-direction:column;gap:16px}
+.venue .town{align-self:flex-start;font-size:.8125rem;font-weight:500;padding:4px 12px;border-radius:999px;background:var(--white);color:var(--navy);border:1px solid var(--line-2)}
+.venue h3{margin-top:-4px}
+.venue .meta li{font-size:.9375rem}
+.venue .meta .i{color:var(--navy)}
+.venue address{font-style:normal}
+.venue .meta .sub{color:var(--muted)}
+.here{display:grid;gap:8px}
+.here:empty{display:none}
+.here .lbl{font-size:.8125rem;font-weight:500;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;padding:4px 12px 4px 8px;border-radius:999px;background:var(--g-bg);color:var(--ink);line-height:1.4}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g);flex:none}
+.venue .btn{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 16px}
+
+/* faq */
+.faq{display:grid;margin-top:32px;border-top:1px solid var(--line)}
+.faq > div{padding:24px 0;border-bottom:1px solid var(--line);display:grid;gap:8px}
 @media (min-width:860px){.faq > div{grid-template-columns:22em 1fr;gap:32px}}
-.faq h3{font-size:1.08rem}
+.faq h3{font-size:1.125rem}
 .faq p{color:var(--muted)}
+.faq-h{margin-top:96px}
+@media (max-width:899px){.faq-h{margin-top:48px}}
 
 /* book */
 .book{background:var(--navy);color:#e8eef7;text-align:center}
-.book h2{color:var(--white);margin-bottom:14px}
+.book h2{color:var(--white);margin-bottom:16px}
 .book p{max-width:34em;margin:0 auto}
-.book .actions{justify-content:center;margin-top:28px}
+.book .actions{justify-content:center;margin-top:32px}
 .book .btn-primary{background:var(--white);color:var(--navy)}
 .book .btn-primary:hover{background:var(--cream)}
-.book .btn-ghost{color:var(--white);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.book .btn-ghost{color:var(--white);box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .7)}
 .book .btn-ghost:hover{background:var(--white);color:var(--navy)}
 
-footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
-.foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
-.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9375rem}
+.foot{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.foot .fb{display:flex;align-items:center;gap:12px}
+.foot .fb img{width:32px;height:28px}
+.foot nav{display:flex;flex-wrap:wrap;gap:16px}
 .foot a{color:var(--muted)}
 
 /* Google badge (hero) */
-.gbadge{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:10px 16px 10px 12px;text-decoration:none;color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.07)}
-.gbadge:hover{box-shadow:0 8px 22px rgba(0,0,0,.11)}
-.gbadge svg{width:30px;height:30px;flex:none}
-.gbadge .sc{display:flex;align-items:center;gap:4px;font-weight:600;font-size:1.05rem}
+.gbadge{display:inline-flex;align-items:center;gap:12px;margin-top:24px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:12px 16px 12px 12px;text-decoration:none;color:var(--ink);box-shadow:0 6px 16px rgb(16 44 81 / .07);transition:box-shadow .2s ease-out}
+.gbadge:hover{box-shadow:0 8px 24px rgb(16 44 81 / .12)}
+.gbadge svg{width:32px;height:32px;flex:none}
+.gbadge .sc{display:flex;align-items:center;gap:4px;font-weight:600;font-size:1.125rem}
 .gbadge .sc i{font-style:normal;color:#f4b400}
 .gbadge b{display:block;font-weight:600;line-height:1.2}
-.gbadge small{display:block;color:var(--muted);font-size:.85rem;line-height:1.2}
+.gbadge small{display:block;color:var(--muted);font-size:.8125rem;line-height:1.2}
 
-/* class cards built from Bookwhen */
-.card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin-top:auto;padding-top:6px}
-.card .tags{margin-top:0;padding-top:0}
-.booklink{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:500;text-decoration:none;white-space:nowrap}
-.venue > a,.foot nav a{display:inline-flex;align-items:center;min-height:44px}
-.booklink::after{content:" \2192"}
+.booklink{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 4px;font-weight:500;text-decoration:none;white-space:nowrap}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px}
+.booklink .i{width:18px;height:18px;stroke-width:2}
 .booklink:hover{text-decoration:underline;text-underline-offset:4px}
-.full{font-size:.92rem;color:var(--muted)}
-.full b{color:var(--ink);font-weight:500}
-.loadfail{padding:22px;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.loadfail{padding:24px;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.tt-actions{margin-top:24px}
+.tt-foot{margin-top:16px;color:var(--muted);max-width:46em}
 
 /* coming up */
-.special{display:grid;gap:14px;margin-bottom:28px}
-.special .card{background:var(--white);border-color:var(--tan)}
-.special .kicker{font-size:.9rem;color:var(--muted)}
-.days{display:grid;gap:22px}
-.day h3{font-size:1.05rem;margin-bottom:8px}
-.sess{display:grid;grid-template-columns:4.6em 1fr;gap:2px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.special{display:grid;gap:16px;margin-bottom:32px}
+.days{display:grid;gap:24px}
+.day h3{font-size:1.125rem;margin-bottom:8px}
+.sess{display:grid;grid-template-columns:4.6em 1fr;gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}
 .sess:last-child{border-bottom:1px solid var(--line)}
 .sess .t{font-weight:500;font-variant-numeric:tabular-nums;grid-row:span 3}
-.sess .n{font-weight:500}
-.sess .v{color:var(--muted);font-size:.95rem}
-.sess .s{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:.95rem}
-.pill{display:inline-block;font-size:.85rem;padding:3px 10px;border-radius:999px;background:var(--cream);color:var(--navy)}
+.sess .n{font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sess .n::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g,var(--tan));flex:none}
+.sess .v{color:var(--muted);font-size:.9375rem}
+.sess .s{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:.9375rem}
+.pill{display:inline-block;font-size:.8125rem;padding:2px 12px;border-radius:999px;background:var(--cream);color:var(--navy)}
 .pill.out{background:#ececec;color:#555}
 @media (min-width:760px){
   .days{max-width:860px}
@@ -238,50 +256,69 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
   .sess .n{grid-row:1}.sess .v{grid-row:2}
   .sess .s{grid-column:3;grid-row:1 / span 2;justify-content:flex-end}
 }
-.extras{margin-top:26px;color:var(--muted);max-width:46em}
+.extras{margin-top:24px;color:var(--muted);max-width:46em}
+.extras:empty{display:none}
 
 /* Google reviews */
-.rv-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:center}
-.rv-sum{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:var(--ink);padding:18px;border-radius:var(--r);background:var(--white);border:1px solid var(--line)}
-.rv-sum b{font-size:1.4rem;font-weight:500}
-.rv-sum small{color:var(--muted)}
+.rv-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center}
+.rv-sum{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:var(--ink);padding:16px;border-radius:var(--r);background:var(--white);border:1px solid var(--line)}
+.rv-sum b{font-size:1.5rem;font-weight:500}
+.rv-sum small{color:var(--muted);font-size:.875rem}
 .stars{color:#fbbc04;letter-spacing:2px;font-size:1.5rem;line-height:1}
-.gword{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:1.1rem;color:var(--ink)}
+.gword{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:1.125rem;color:var(--ink)}
 .gword svg{width:20px;height:20px}
-.gword i{font-style:normal}
 .rv-car{position:relative;min-width:0}
-.rv-track{display:grid;grid-auto-flow:column;grid-auto-columns:88%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px}
+.rv-track{display:grid;grid-auto-flow:column;grid-auto-columns:88%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 8px;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
 .rv-track::-webkit-scrollbar{display:none}
-.grv{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:9px;scroll-snap-align:start}
-.rv-top{display:grid;grid-template-columns:38px 1fr 22px;gap:11px;align-items:center}
-.rv-top .av{width:38px;height:38px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:500;font-size:1.05rem}
+.grv{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px 24px 24px;display:flex;flex-direction:column;gap:8px;scroll-snap-align:start}
+.rv-top{display:grid;grid-template-columns:40px 1fr 20px;gap:12px;align-items:center}
+.rv-top .av{width:40px;height:40px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:500;font-size:1.125rem}
 .rv-top b{display:block;font-weight:500;line-height:1.2}
-.rv-top small{display:block;color:var(--muted);font-size:.82rem}
+.rv-top small{display:block;color:var(--muted);font-size:.8125rem}
 .grv svg{width:20px;height:20px}
 .grv .st{color:#fbbc04;letter-spacing:1px}
-.grv blockquote{all:unset;font-size:.98rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
-.rv-arr{display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;border-radius:50%;background:var(--white);border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.12);font-size:24px;line-height:1;color:var(--ink);cursor:pointer;padding:0 0 3px}
-.rv-arr.prev{left:-20px}.rv-arr.next{right:-20px}
-.rv-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.grv blockquote{all:unset;font-size:.9375rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+.rv-arr{display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;border-radius:50%;background:var(--white);border:1px solid var(--line);box-shadow:0 6px 16px rgb(16 44 81 / .12);color:var(--ink);cursor:pointer;padding:0;place-items:center}
+.rv-arr .i{width:20px;height:20px;stroke-width:2}
+.rv-arr.prev{left:-20px}.rv-arr.prev .i{transform:scaleX(-1)}.rv-arr.next{right:-20px}
+.rv-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
 .rv-btns svg{width:18px;height:18px}
-.rv-also{text-align:center;margin-top:14px;color:var(--muted);font-size:.95rem}
-@media (min-width:700px){.rv-track{grid-auto-columns:calc((100% - 14px)/2)}}
+.rv-also{text-align:center;margin-top:16px;color:var(--muted);font-size:.9375rem}
+@media (min-width:700px){.rv-track{grid-auto-columns:calc((100% - 16px)/2)}}
 @media (min-width:1000px){
-  .rv-wrap{grid-template-columns:190px minmax(0,1fr);gap:30px}
-  .rv-track{grid-auto-columns:calc((100% - 28px)/3)}
-  .rv-arr{display:block}
+  .rv-wrap{grid-template-columns:192px minmax(0,1fr);gap:32px}
+  .rv-track{grid-auto-columns:calc((100% - 32px)/3);-webkit-mask:none;mask:none}
+  .rv-arr{display:grid}
 }
 
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.5 3.5 5.2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.01"/></symbol>
+  <symbol id="i-pram" viewBox="0 0 24 24"><path d="M3 10h14v1a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-1z"/><path d="M11 10V4a6 6 0 0 1 6 6"/><path d="M17 10l2-4h2"/><circle cx="7.5" cy="19.5" r="1.5"/><circle cx="15.5" cy="19.5" r="1.5"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.5 7v10M17.5 7v10M4 9.5v5M20 9.5v5M6.5 12h11"/></symbol>
+  <symbol id="i-chair" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="9" rx="2"/><path d="M5.5 12.5h13v3h-13z"/><path d="M7 15.5V21M17 15.5V21"/></symbol>
+  <symbol id="i-pilates" viewBox="0 0 24 24"><circle cx="12" cy="4.6" r="2.3"/><path d="M7 4.5 9.8 9h4.4L17 4.5M12 9v5.5M12 14.5c-3 0-6.8 1.8-7.5 4.5 3.2.8 6.6-.3 8.6-1.5M12 14.5c3 0 6.8 1.8 7.5 4.5-3.2.8-6.6-.3-8.6-1.5"/></symbol>
+  <symbol id="i-footprints" viewBox="0 0 24 24"><g style="fill:currentColor;stroke:none"><g transform="rotate(-12 7.5 15)"><path d="M7.5 11.6c2.3 0 3.4 2 3.2 4.7-.2 2.9-1.4 5.2-3.2 5.2s-3-1.8-3.2-4.5C4.1 14.1 5.2 11.6 7.5 11.6z"/><circle cx="9.4" cy="9.3" r="1.25"/><circle cx="7.2" cy="8.7" r="1"/><circle cx="5.4" cy="9.3" r=".9"/><circle cx="4" cy="10.5" r=".75"/></g><g transform="rotate(12 16.5 8.5)"><path d="M16.5 5.1c2.3 0 3.4 2 3.2 4.7-.2 2.9-1.4 5.2-3.2 5.2s-3-1.8-3.2-4.5C13.1 7.6 14.2 5.1 16.5 5.1z" transform="matrix(-1 0 0 1 33 0)"/><circle cx="14.6" cy="2.8" r="1.25"/><circle cx="16.8" cy="2.2" r="1"/><circle cx="18.6" cy="2.8" r=".9"/><circle cx="20" cy="4" r=".75"/></g></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-cuppa" viewBox="0 0 24 24"><path d="M5 2.5h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8L6.5 21v-3.5H5a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z"/><path d="M6.8 9.6h8.4v2.2a3.2 3.2 0 0 1-3.2 3.2h-2a3.2 3.2 0 0 1-3.2-3.2z"/><path d="M15.2 10.2h.8a1.7 1.7 0 0 1 0 3.4h-1.1"/><path style="stroke-width:2" d="M9.4 4.6c-.9.9.9 1.9 0 3M12.6 4.6c-.9.9.9 1.9 0 3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-parking" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/></symbol>
+  <symbol id="i-directions" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
 
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Flourish Fitness with Amy, back to top">
-      <img src="img/mark.png" alt="" width="40" height="36">
-      Flourish Fitness <span>with Amy</span>
+      <img src="img/mark.svg" alt="" width="48" height="42">
+      <span class="bt"><b>Flourish Fitness</b><small>with Amy</small></span>
     </a>
     <nav class="links" aria-label="Main">
       <a href="#classes">Classes</a>
@@ -359,7 +396,7 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
     </div>
     <p class="extras" id="extras-note"></p>
     <p class="tt-foot">If a class is full, message Amy and she'll put you on the waiting list.</p>
-    <div class="actions" style="margin-top:22px">
+    <div class="actions tt-actions">
       <a class="btn btn-primary" href="https://bookwhen.com/flourishfitnesswithamy" target="_blank" rel="noopener">See every date on Bookwhen</a>
     </div>
   </div>
@@ -392,7 +429,7 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
     </div>
     <div class="rv-wrap">
       <a class="rv-sum" href="https://www.google.com/search?q=Flourish+Fitness+With+Amy+Abergele#lrd=0x486527b32355cdf5:0x4229ab0afd63c175,1,,," target="_blank" rel="noopener"><b>Excellent</b><span class="stars" aria-label="5 out of 5">★★★★★</span><small>Based on <u>21 reviews</u></small><span class="gword"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Google</span></a>
-      <div class="rv-car"><button type="button" class="rv-arr prev" aria-label="Previous reviews">‹</button><div class="rv-track"><figure class="grv"><div class="rv-top"><span class="av" style="background:#102C51">H</span><div><b>Helen R</b><small>Preglates, MumFit Social and Lift</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I’ve been to Preglates, MumFit Social and MumLift at Flourish Fitness, and I’ve loved every class! Amy is so welcoming and has a wonderful way of making you feel like a friend from the moment you walk in. I’ve never once felt uncomfortable if my baby gets fussy, and the workouts are suitable for all fitness levels while still being really effective.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#8a6a3e">S</span><div><b>Shona W</b><small>MumFit Social and MumFit Lift</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I remember leaving my first MumFit Social class when my little one was 3 months old and feeling amazing as it was the first time since I’d given birth that I felt like myself again! … With minimal childcare available these classes have been a lifeline for me, enabling me to return to the gym but even better, bring my baby with me.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#9b4d5c">L</span><div><b>Lydia R</b><small>Pilates and MumFit Social</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“Cannot recommend Amy enough, she is so welcoming and makes you feel completely at ease. I found Amy in pregnancy for Pilates and have continued to go to all the classes with my baby afterwards … the friends I have made in the groups have made my maternity leave so enjoyable.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#3f6b5a">A</span><div><b>Alex P</b><small>Pregnancy and postnatal</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“Whilst Amy is so welcoming and friendly her knowledge on safe and effective fitness pre and post natal is second to none. … I’ve met genuine friends and fallen back in love with exercise and looking after my body and my mental wellbeing in the most positive environment you could wish for.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#102C51">A</span><div><b>Amy R</b><small>MumFit Preglates</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I started going after 20 weeks pregnancy and found it a great class to stretch and feel a bit of a burn, but as I progressed into the later stages of pregnancy, I really noticed the difference in reducing back and pelvic pain.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#8a6a3e">L</span><div><b>Lorna C</b><small>MumFit classes</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I highly recommend Amy’s classes to anyone who wants to exercise but struggles with childcare. There’s a safe space for your little ones to play while you work out, it’s the perfect balance!”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#9b4d5c">E</span><div><b>Ellen G</b><small>Pilates</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I’ve attended a few of Amy’s Pilates classes and have left each session feeling fully relaxed & uplifted. Amy creates such a warm & welcoming environment that makes everyone feel comfortable.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#3f6b5a">L</span><div><b>Laura C</b><small>Women’s HIIT</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“What a class! Unbelievable instructor! Super motivating. What a way to start a Monday. Always come out with a sweat and smile.”</blockquote></figure></div><button type="button" class="rv-arr next" aria-label="More reviews">›</button></div>
+      <div class="rv-car"><button type="button" class="rv-arr prev" aria-label="Previous reviews"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button><div class="rv-track"><figure class="grv"><div class="rv-top"><span class="av" style="background:#102C51">H</span><div><b>Helen R</b><small>Preglates, MumFit Social and Lift</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I’ve been to Preglates, MumFit Social and MumLift at Flourish Fitness, and I’ve loved every class! Amy is so welcoming and has a wonderful way of making you feel like a friend from the moment you walk in. I’ve never once felt uncomfortable if my baby gets fussy, and the workouts are suitable for all fitness levels while still being really effective.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#8a6a3e">S</span><div><b>Shona W</b><small>MumFit Social and MumFit Lift</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I remember leaving my first MumFit Social class when my little one was 3 months old and feeling amazing as it was the first time since I’d given birth that I felt like myself again! … With minimal childcare available these classes have been a lifeline for me, enabling me to return to the gym but even better, bring my baby with me.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#9b4d5c">L</span><div><b>Lydia R</b><small>Pilates and MumFit Social</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“Cannot recommend Amy enough, she is so welcoming and makes you feel completely at ease. I found Amy in pregnancy for Pilates and have continued to go to all the classes with my baby afterwards … the friends I have made in the groups have made my maternity leave so enjoyable.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#3f6b5a">A</span><div><b>Alex P</b><small>Pregnancy and postnatal</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“Whilst Amy is so welcoming and friendly her knowledge on safe and effective fitness pre and post natal is second to none. … I’ve met genuine friends and fallen back in love with exercise and looking after my body and my mental wellbeing in the most positive environment you could wish for.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#102C51">A</span><div><b>Amy R</b><small>MumFit Preglates</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I started going after 20 weeks pregnancy and found it a great class to stretch and feel a bit of a burn, but as I progressed into the later stages of pregnancy, I really noticed the difference in reducing back and pelvic pain.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#8a6a3e">L</span><div><b>Lorna C</b><small>MumFit classes</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I highly recommend Amy’s classes to anyone who wants to exercise but struggles with childcare. There’s a safe space for your little ones to play while you work out, it’s the perfect balance!”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#9b4d5c">E</span><div><b>Ellen G</b><small>Pilates</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“I’ve attended a few of Amy’s Pilates classes and have left each session feeling fully relaxed & uplifted. Amy creates such a warm & welcoming environment that makes everyone feel comfortable.”</blockquote></figure><figure class="grv"><div class="rv-top"><span class="av" style="background:#3f6b5a">L</span><div><b>Laura C</b><small>Women’s HIIT</small></div><svg viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div><div class="st" aria-label="5 stars">★★★★★</div><blockquote>“What a class! Unbelievable instructor! Super motivating. What a way to start a Monday. Always come out with a sweat and smile.”</blockquote></figure></div><button type="button" class="rv-arr next" aria-label="More reviews"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
     </div>
     <div class="rv-btns">
       <a class="btn btn-primary" href="https://www.google.com/search?q=Flourish+Fitness+With+Amy+Abergele#lrd=0x486527b32355cdf5:0x4229ab0afd63c175,1,,," target="_blank" rel="noopener">Read all 21 reviews on Google</a>
@@ -402,37 +439,47 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
   </div>
 </section>
 
-<section class="classes" id="venues">
+<section class="venues-sec" id="venues">
   <div class="wrap">
     <div class="section-head">
-      <h2>Where classes happen</h2>
+      <h2>Venues and locations</h2>
+      <p>Classes run at three venues in Abergele and Dyserth, all with free parking nearby.</p>
     </div>
     <div class="venues">
       <div class="venue" data-postcode="LL22 7BP">
+        <span class="town">Abergele</span>
         <h3>Yr Hen Ysgol</h3>
-        <address>Market Street, Abergele LL22 7BP</address>
-        <p class="here"></p>
-        <p class="uses">The community centre next to the library. Free 2-hour parking in the library car park, or 3 hours at Tesco across the road.</p>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Yr+Hen+Ysgol+Market+Street+Abergele+LL22+7BP" target="_blank" rel="noopener">Open in Google Maps</a>
+        <ul class="meta">
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Market Street, Abergele LL22 7BP</address><span class="sub">The community centre next to the library.</span></span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free 2-hour parking in the library car park, or 3 hours at Tesco across the road.</span></li>
+        </ul>
+        <div class="here"></div>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Yr+Hen+Ysgol+Market+Street+Abergele+LL22+7BP" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
       <div class="venue" data-postcode="LL22 7SH">
+        <span class="town">Abergele</span>
         <h3>StudiOMG</h3>
-        <address>Water Street, Abergele LL22 7SH</address>
-        <p class="here"></p>
-        <p class="uses">Free parking in the Water Street car park, across the road.</p>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=StudiOMG+Water+Street+Abergele+LL22+7SH" target="_blank" rel="noopener">Open in Google Maps</a>
+        <ul class="meta">
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Water Street, Abergele LL22 7SH</address></span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free parking in the Water Street car park, across the road.</span></li>
+        </ul>
+        <div class="here"></div>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=StudiOMG+Water+Street+Abergele+LL22+7SH" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
       <div class="venue" data-postcode="LL18 6DJ">
+        <span class="town">Dyserth</span>
         <h3>Thryv Fit</h3>
-        <address>Unit 4-5, Talargoch Trading Estate, Meliden Road, Dyserth LL18 6DJ</address>
-        <p class="here"></p>
-        <p class="uses">The old Fitness Academy: first left as you turn in by the containers. Free parking outside.</p>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Thryv+Fit+Talargoch+Trading+Estate+Dyserth+LL18+6DJ" target="_blank" rel="noopener">Open in Google Maps</a>
+        <ul class="meta">
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><address>Unit 4-5, Talargoch Trading Estate, Meliden Road, Dyserth LL18 6DJ</address><span class="sub">The old Fitness Academy: first left as you turn in by the containers.</span></span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-parking"/></svg><span>Free parking outside.</span></li>
+        </ul>
+        <div class="here"></div>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Thryv+Fit+Talargoch+Trading+Estate+Dyserth+LL18+6DJ" target="_blank" rel="noopener">Directions<svg class="i" aria-hidden="true"><use href="#i-directions"/></svg></a>
       </div>
     </div>
 
-    <h2 style="margin-top:72px">Common questions</h2>
-    <div class="faq" style="margin-top:28px">
+    <h2 class="faq-h">Common questions</h2>
+    <div class="faq">
       <div><h3>When can I start after having my baby?</h3><p>From 6 weeks after birth, or 8 to 10 weeks after a C-section, once you feel ready to exercise again. Go at whatever pace feels right for you.</p></div>
       <div><h3>Which classes can my baby come to?</h3><p>MumFit Social (babies up to 3), MumFit Lift and MumFit Lift+. Bring a car seat, pram or blanket for them. Women's HIIT is baby-free, so it's an hour for you.</p></div>
       <div><h3>I'm pregnant. Can I join?</h3><p>Yes, MumFit Preglates is for every stage of pregnancy. Please don't come if a healthcare professional has told you not to exercise.</p></div>
@@ -458,7 +505,7 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
 
 <footer>
   <div class="wrap foot">
-    <p>Flourish Fitness with Amy · Abergele and Dyserth, North Wales</p>
+    <div class="fb"><img src="img/mark.svg" alt="" width="32" height="28"><p>Flourish Fitness with Amy · Abergele and Dyserth, North Wales</p></div>
     <nav aria-label="Social">
       <a href="https://www.instagram.com/flourishfitnesswithamy/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/profile.php?id=61575793805490" target="_blank" rel="noopener">Facebook</a>
@@ -476,30 +523,34 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
   var BW = 'https://bookwhen.com/flourishfitnesswithamy';
   var MSG = 'https://ig.me/m/flourishfitnesswithamy';
   var VENUES = {'LL22 7BP': 'Yr Hen Ysgol, Abergele', 'LL22 7SH': 'StudiOMG, Water Street, Abergele', 'LL18 6DJ': 'Thryv Fit, Dyserth'};
-  var GROUPS = [['pregnancy', 'During pregnancy'], ['baby', 'With your baby'], ['you', 'Just for you']];
+  var GROUPS = [['pregnancy', 'During pregnancy', 'From your first trimester to your due date.'],
+                ['baby', 'With your baby', 'Bring your baby along, from 6 weeks after birth.'],
+                ['you', 'Just for you', 'Baby-free classes: an hour for you.']];
+  var ICON = {pregnancy: 'pram', baby: 'pram', you: 'dumbbell', special: 'star'};
   // Amy's words for each class; matched on the Bookwhen class name (first match wins)
   var INFO = [
     {m: /preglates|pregnan/, g: 'pregnancy', tags: ['Pregnancy', 'All trimesters'],
      text: 'Pilates-based pregnancy class. A gentle warm-up, pregnancy-safe Pilates moves, core and pelvic floor work, then a deep stretch and guided relaxation. Every exercise can be adapted, from your first trimester to your due date. Lots of the mums who meet here stay friends once their babies arrive.',
      note: "If a healthcare professional has advised you not to exercise during your pregnancy, please don't come to this class."},
-    {m: /mumfit social/, g: 'baby', tags: ['Babies 0 to 3', 'From 6 weeks postnatal'],
+    {m: /mumfit social/, g: 'baby', icon: 'cuppa', tags: ['Babies 0 to 3', 'From 6 weeks postnatal'],
      text: 'A 45-minute workout with a different theme each week, then a free hot drink and a catch-up with other mums. Postnatal-safe moves, including core and pelvic floor. Baby chairs, toys and room for prams.'},
     {m: /lift\s*\+|lift plus/, g: 'baby', tags: ['Max 5 people', 'Babies welcome'],
      text: 'Small-group personal training for five people at most. More time on lifting technique, and a session shaped around you. Babies welcome, or come solo.'},
-    {m: /mumfit lift/, g: 'baby', tags: ['Babies welcome', 'From 6 weeks postnatal'],
+    {m: /mumfit lift/, g: 'baby', icon: 'dumbbell', tags: ['Babies welcome', 'From 6 weeks postnatal'],
      text: 'Postnatal strength training in a proper gym, with the whole gym to ourselves. Bring your baby (Amy brings toys and a pop-up playpen) or come on your own if you have childcare.'},
-    {m: /hiit/, g: 'you', tags: ['All levels', 'Baby-free'],
+    {m: /mum\s*(and|&)?\s*baby/, g: 'baby', tags: ['Mum and baby']},
+    {m: /hiit/, g: 'you', icon: 'heart', tags: ['All levels', 'Baby-free'],
      text: "High-energy interval training to get your heart pumping, core strength work and a cool-down stretch. Suits every fitness level, whether you're returning to exercise or building strength."},
-    {m: /chair pilates/, g: 'you', tags: ['Seated'],
+    {m: /chair pilates/, g: 'you', icon: 'chair', tags: ['Seated'],
      text: 'Pilates done seated on a chair, using resistance bands. A gentle way to keep strong and mobile.'},
-    {m: /pilates/, g: 'you', tags: ['Beginners welcome'],
+    {m: /pilates/, g: 'you', icon: 'pilates', tags: ['Beginners welcome'],
      text: 'A calm class for posture, strength and flexibility, finished with a guided relaxation. No Pilates experience needed. Bring a pillow and blanket for the relaxation if you like.'}
   ];
   // Weekly classes that aren't booked on Bookwhen (left out if one with the same name appears there)
   var EXTRA = [
-    {key: 'chair pilates', title: 'Chair Pilates', weekday: 'Tuesday', start: '09:30', postcode: 'LL22 7BP', priceHtml: 'Just turn up <span>and pay on the day</span>', tagsExtra: ['Pay as you go']},
-    {key: 'sensory steps', title: 'Sensory Steps', weekday: 'Tuesday', start: '13:30', where: 'Abergele', g: 'baby', tags: ['Free', 'With Babi Actif'],
-     text: 'A free session for parents and babies, run with Babi Actif.', priceHtml: 'Free <span>contact Babi Actif for your space</span>'}
+    {key: 'chair pilates', title: 'Chair Pilates', weekday: 'Tuesday', start: '09:30', postcode: 'LL22 7BP', priceHtml: 'Pay on the day<span>per class</span>', noBook: 'Just turn up, no booking'},
+    {key: 'sensory steps', title: 'Sensory Steps', weekday: 'Tuesday', start: '13:30', where: 'Abergele', g: 'baby', icon: 'footprints', tags: ['Parents and babies', 'With Babi Actif'],
+     text: 'A free session for parents and babies, run with Babi Actif.', priceHtml: 'Free<span>with Babi Actif</span>', noBook: 'Ask Babi Actif for a space'}
   ];
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
@@ -520,18 +571,24 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
     if (c.block != null) return 'Block booking <span>pay for the block up front</span>';
     return '';
   }
-  function card(c, wide) {
-    var I = info(c), tags = (c.tags || I.tags || []).concat(c.tagsExtra || []);
+  function ic(n) { return '<svg class="i" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; }
+  function group(c) { return c.oneOff ? 'special' : (c.g || info(c).g); }
+  function card(c, wide, kick) {
+    var I = info(c), g = group(c), tags = (c.tags || I.tags || []).concat(c.tagsExtra || []);
+    var desc = c.text || I.text || (c.description || [])[0] || '';
     var foot = c.soldOutAll
-      ? '<p class="full"><b>Fully booked.</b> <a href="' + MSG + '" target="_blank" rel="noopener">Message Amy</a> to join the waiting list.</p>'
-      : (c.url ? '<a class="booklink" href="' + esc(c.url) + '" target="_blank" rel="noopener">Book</a>' : '');
-    var side = '<h3>' + esc(c.title) + '</h3><p class="when">' + esc(when(c)) + '</p><p class="where">' + esc(where(c)) + '</p>';
-    var body = '<p class="desc">' + esc(c.text || I.text || '') + '</p>' + (I.note ? '<p class="note">' + esc(I.note) + '</p>' : '');
-    var tail = (tags.length ? '<div class="tags">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div>' : '')
-      + '<div class="card-foot"><p class="price">' + price(c) + '</p>' + foot + '</div>';
-    return wide
-      ? '<article class="card wide"><div class="side">' + side + tail + '</div><div class="body">' + body + '</div></article>'
-      : '<article class="card">' + side + body + tail + '</article>';
+      ? '<p class="full"><b>Fully booked</b><a href="' + MSG + '" target="_blank" rel="noopener">Message Amy</a> to join the waiting list.</p>'
+      : c.url ? '<a class="btn btn-primary btn-book" href="' + esc(c.url) + '" target="_blank" rel="noopener" aria-label="Book now: ' + esc(c.title) + '">Book now' + ic('arrow') + '</a>'
+      : c.noBook ? '<span class="nobook">' + ic('check') + esc(c.noBook) + '</span>' : '';
+    var meta = '<ul class="meta"><li>' + ic('clock') + '<span class="when">' + esc(c.whenText || when(c)) + '</span></li>'
+      + '<li>' + ic('pin') + '<span>' + esc(where(c)) + '</span></li>'
+      + (tags.length ? '<li>' + ic('users') + '<span>' + tags.map(esc).join(' · ') + '</span></li>' : '') + '</ul>';
+    return '<article class="card g-' + g + (wide ? ' wide' : '') + '">'
+      + '<div class="card-band"><span class="ci">' + ic(g === 'special' ? ICON.special : (c.icon || I.icon || ICON[g])) + '</span><div>' + (kick ? '<span class="kick">' + esc(kick) + '</span>' : '') + '<h3>' + esc(c.title) + '</h3></div></div>'
+      + '<div class="card-body">' + meta
+      + (desc ? '<p class="desc">' + esc(desc) + '</p>' : '')
+      + (I.note ? '<p class="note">' + ic('info') + '<span>' + esc(I.note) + '</span></p>' : '')
+      + '<div class="card-foot"><p class="price">' + price(c) + '</p>' + foot + '</div></div></article>';
   }
 
   if (!D || !D.classes) return;  // keep the "see Bookwhen" fallback text
@@ -544,9 +601,9 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
   // 1. class cards, grouped
   var html = '';
   GROUPS.forEach(function (g) {
-    var list = all.filter(function (c) { return (c.g || info(c).g) === g[0]; });
+    var list = all.filter(function (c) { return group(c) === g[0]; });
     if (!list.length) return;
-    html += '<div class="group"><h3>' + g[1] + '</h3>' + (list.length === 1 ? card(list[0], true)
+    html += '<div class="group g-' + g[0] + '"><div class="group-head"><h3>' + g[1] + '</h3><p>' + g[2] + '</p></div>' + (list.length === 1 ? card(list[0], true)
       : '<div class="cards' + (list.length % 3 === 0 ? ' three' : '') + '">' + list.map(function (c) { return card(c); }).join('') + '</div>') + '</div>';
   });
   document.getElementById('class-groups').innerHTML = html;
@@ -562,8 +619,8 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
     return '<div class="day"><h3>' + fmtDay(d.date) + '</h3>' + d.list.map(function (s) {
       var c = byKey[s.key] || {};
       var st = s.soldOut ? '<span class="pill out">Fully booked</span>'
-        : '<a class="booklink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Book</a>';
-      return '<div class="sess"><span class="t">' + t12(s.start) + '</span><span class="n">' + esc(s.title) + (c.oneOff ? ' <span class="pill">Special</span>' : '') + '</span><span class="v">' + esc(where(c)) + '</span><span class="s">' + st + '</span></div>';
+        : '<a class="booklink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Book' + ic('arrow') + '</a>';
+      return '<div class="sess g-' + (c.key ? group(c) : 'you') + '"><span class="t">' + t12(s.start) + '</span><span class="n">' + esc(s.title) + (c.oneOff ? ' <span class="pill">Special</span>' : '') + '</span><span class="v">' + esc(where(c)) + '</span><span class="s">' + st + '</span></div>';
     }).join('') + '</div>';
   }).join('') : '<p class="loadfail">No dates are on Bookwhen for the next two weeks yet. <a href="' + BW + '" target="_blank" rel="noopener">Check Bookwhen</a> or message Amy.</p>';
 
@@ -571,9 +628,9 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
   var specials = D.classes.filter(function (c) { return c.oneOff; }).map(function (c) {
     var s = D.sessions.filter(function (x) { return x.key === c.key && new Date(x.date + 'T' + x.start) > now; })[0];
     if (!s) return '';
-    return '<article class="card"><p class="kicker">Special event, ' + fmtDay(s.date) + ', ' + t12(s.start) + '</p><h3>' + esc(c.title) + '</h3><p class="where">' + esc(where(c)) + '</p>'
-      + (c.description && c.description[0] ? '<p class="desc">' + esc(c.description[0]) + '</p>' : '')
-      + '<div class="card-foot"><p class="price">' + price(c) + '</p>' + (s.soldOut ? '<span class="pill out">Fully booked</span>' : '<a class="booklink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Book</a>') + '</div></article>';
+    var x = Object.assign({}, c, {whenText: fmtDay(s.date) + ', ' + t12(s.start) + (c.minutes ? ' to ' + t12(plus(s.start, c.minutes)) : ''),
+      url: s.url, soldOutAll: s.soldOut});
+    return card(x, false, 'Special event');
   }).join('');
   document.getElementById('special').innerHTML = specials;
 
@@ -583,8 +640,9 @@ footer{padding:36px 0 44px;color:var(--muted);font-size:.95rem}
 
   // 3. which classes run at each venue
   document.querySelectorAll('.venue[data-postcode]').forEach(function (v) {
-    var names = all.filter(function (c) { return c.postcode === v.dataset.postcode; }).map(function (c) { return c.title; });
-    v.querySelector('.here').textContent = names.length ? 'Classes here: ' + names.join(', ') + '.' : '';
+    var list = all.filter(function (c) { return c.postcode === v.dataset.postcode; });
+    v.querySelector('.here').innerHTML = list.length ? '<span class="lbl">Classes here</span><div class="chips">'
+      + list.map(function (c) { return '<span class="chip g-' + group(c) + '">' + esc(c.title) + '</span>'; }).join('') + '</div>' : '';
   });
 })();
 
