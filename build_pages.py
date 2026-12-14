@@ -441,7 +441,7 @@ class Site:
         photo = ''
         if p.get('photo'):
             src, alt, w, h = p['photo']
-            photo = ('<div class="hero-photo"><picture><source srcset="/img/' + src + '.webp" type="image/webp"><img src="/img/' + src + '.jpg" alt="' + esc(alt)
+            photo = ('<div class="hero-photo"><picture><source srcset="/img/' + src + '-800.webp 800w, /img/' + src + '.webp ' + str(w) + 'w" sizes="(min-width: 900px) 560px, 100vw" type="image/webp"><img src="/img/' + src + '.jpg" alt="' + esc(alt)
                      + '" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high"></picture></div>')
 
         out = self.page_head(p, url) + ld_script(graph) + '\n' + self.style + '\n</head>\n<body>\n' + self.sprite + '\n\n' + self.header + '''
@@ -500,7 +500,7 @@ class Site:
 <section class="about page-about">
   <div class="wrap about-grid">
     <div class="about-photo">
-      <picture><source srcset="/img/amy.webp" type="image/webp"><img src="/img/amy.jpg" alt="Amy, who runs Flourish Fitness" width="580" height="690" loading="lazy"></picture>
+      <picture><source srcset="/img/amy-440.webp 440w, /img/amy.webp 580w" sizes="(min-width: 900px) 440px, 90vw" type="image/webp"><img src="/img/amy.jpg" alt="Amy, who runs Flourish Fitness" width="580" height="690" loading="lazy"></picture>
     </div>
     <div>
       <h2>Your instructor, Amy</h2>
@@ -555,9 +555,8 @@ class Site:
                 + '<meta property="og:description" content="' + esc(p['description']) + '">\n<meta property="og:url" content="' + url + '">\n'
                 + '<meta property="og:image" content="' + SITE + '/img/og.jpg">\n<meta name="theme-color" content="#102C51">\n'
                 + '<link rel="icon" href="/img/mark.svg" type="image/svg+xml">\n<link rel="icon" href="/img/apple-touch-icon.png" sizes="180x180" type="image/png">\n'
-                + '<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-                + '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-                + '<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">\n')
+                + '<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">\n'
+                + '<link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>\n')
 
     def venue_block(self, pc):
         m = re.search(r'<div class="venue" data-postcode="' + pc + r'">.*?Directions<svg[^>]*><use[^>]*/></svg></a>\s*</div>', self.index, re.S)
@@ -568,8 +567,7 @@ class Site:
         self.style = between(s, '<style>', '</style>')
         self.sprite = between(s, '<svg width="0" height="0"', '</svg>\n')
         self.header = to_root(between(s, '<header>', '</header>')).replace(
-            '<a class="brand" href="/#top" aria-label="Flourish Fitness with Amy, back to top">',
-            '<a class="brand" href="/" aria-label="Flourish Fitness with Amy, home">')
+            '<a class="brand" href="/#top">', '<a class="brand" href="/">')
         self.book = between(s, '<section class="book" id="book">', '</section>')
         self.footer = to_root(between(s, '<footer>', '</footer>'))
         for p in PAGES:
