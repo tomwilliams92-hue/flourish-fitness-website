@@ -31,18 +31,18 @@ window.FLOURISH_CLASSES = {
    "weekday": "Tuesday",
    "start": "10:30",
    "minutes": 60,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000",
+   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-spmea-20270105103000",
    "end": "11:30",
    "venue": "Yr Hen Ysgol",
    "street": "Market Street",
    "town": "Abergele",
    "postcode": "LL22 7BP",
-   "payg": 9.5,
-   "block": 8.5,
+   "payg": null,
+   "block": 42.5,
    "description": [
-    "November 10th - Bonfire up your Fitness \nNovember 17th - Berry Strong Mama \nNovember 24th - Cirque de Baba \nDecember 1st - Jingle Bell Burn \nDecember 15th - Merry Fitmas"
+    "5th January\n12th January \n19th January\n26th January \n2nd February"
    ],
-   "blockOnly": false,
+   "blockOnly": true,
    "free": false,
    "soldOutAll": false
   },
@@ -158,14 +158,6 @@ window.FLOURISH_CLASSES = {
   }
  ],
  "sessions": [
-  {
-   "key": "mumfit social",
-   "title": "MumFit Social",
-   "date": "2026-12-15",
-   "start": "10:30",
-   "soldOut": true,
-   "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s4umw-20261215103000"
-  },
   {
    "key": "women s hiit",
    "title": "Women's HIIT",
@@ -383,5 +375,5 @@ window.FLOURISH_CLASSES = {
    "url": "https://bookwhen.com/flourishfitnesswithamy/e/ev-s49ca-20270108111500"
   }
  ],
- "checked": "2026-12-10T07:52Z"
+ "checked": "2026-12-15T12:39Z"
 };
