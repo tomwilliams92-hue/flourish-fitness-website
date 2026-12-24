@@ -781,6 +781,64 @@ footer .foot-pages{flex-basis:100%;display:flex;flex-wrap:wrap;gap:0 24px;paddin
       <a href="/pilates/">Pilates</a>
       <a href="/womens-hiit/">Women's HIIT</a>
     </nav>
+    <!-- tomoni seal credit --><style>/* Tomoni seal mark. --m = size of the solid mark, --o = the dot's outer edge (radius), --w = tail thickness */
+.tms{--tms-c:61,58,122;--m:32px;--o:5.4px;--w:1.6px;
+  /* orbit: never closer than the mark + the whole dot + 1.5px of clear space */
+  --R:max(var(--m)*.61,var(--m)*.5 + var(--o) + 1.5px);
+  position:relative;display:inline-block;flex:none;width:calc(2*(var(--R) + var(--o)));height:calc(2*(var(--R) + var(--o)));color:inherit}
+.on-dark .tms{--tms-c:190,187,228}
+.tms span{position:absolute;display:block;margin:0;padding:0;border-radius:50%}
+.tms svg{position:absolute;left:50%;top:50%;width:var(--m);height:var(--m);margin:calc(var(--m)/-2) 0 0 calc(var(--m)/-2);overflow:visible;fill:currentColor}
+.tms .tms-k,.tms .tms-r{inset:0}
+.tms .tms-r{transform:rotate(40deg);animation:tms-spin 28s linear infinite}
+.tms .tms-t{inset:calc(var(--o) - var(--w)/2);background:conic-gradient(rgba(var(--tms-c),0) 7.0%,rgba(var(--tms-c),0.025) 10.9%,rgba(var(--tms-c),0.055) 14.8%,rgba(var(--tms-c),0.087) 18.6%,rgba(var(--tms-c),0.121) 22.5%,rgba(var(--tms-c),0.156) 26.4%,rgba(var(--tms-c),0.193) 30.2%,rgba(var(--tms-c),0.230) 34.1%,rgba(var(--tms-c),0.269) 38.0%,rgba(var(--tms-c),0.308) 41.9%,rgba(var(--tms-c),0.347) 45.8%,rgba(var(--tms-c),0.387) 49.6%,rgba(var(--tms-c),0.428) 53.5%,rgba(var(--tms-c),0.469) 57.4%,rgba(var(--tms-c),0.511) 61.2%,rgba(var(--tms-c),0.553) 65.1%,rgba(var(--tms-c),0.596) 69.0%,rgba(var(--tms-c),0.639) 72.9%,rgba(var(--tms-c),0.682) 76.8%,rgba(var(--tms-c),0.726) 80.6%,rgba(var(--tms-c),0.770) 84.5%,rgba(var(--tms-c),0.815) 88.4%,rgba(var(--tms-c),0.860) 92.2%,rgba(var(--tms-c),0.905) 96.1%,rgba(var(--tms-c),0.950) 100.0%);
+  -webkit-mask:radial-gradient(closest-side,transparent calc(100% - var(--w) - .4px),#000 calc(100% - var(--w) + .2px),#000 calc(100% - .5px),transparent 100%);
+  mask:radial-gradient(closest-side,transparent calc(100% - var(--w) - .4px),#000 calc(100% - var(--w) + .2px),#000 calc(100% - .5px),transparent 100%)}
+.tms .tms-g{--b:calc(var(--o)*1.15);inset:calc(var(--o) - var(--b)/2);background:conic-gradient(rgba(var(--tms-c),0) 70.0%,rgba(var(--tms-c),0.008) 72.5%,rgba(var(--tms-c),0.026) 75.0%,rgba(var(--tms-c),0.052) 77.5%,rgba(var(--tms-c),0.085) 80.0%,rgba(var(--tms-c),0.124) 82.5%,rgba(var(--tms-c),0.169) 85.0%,rgba(var(--tms-c),0.220) 87.5%,rgba(var(--tms-c),0.276) 90.0%,rgba(var(--tms-c),0.337) 92.5%,rgba(var(--tms-c),0.403) 95.0%,rgba(var(--tms-c),0.474) 97.5%,rgba(var(--tms-c),0.550) 100.0%);
+  -webkit-mask:radial-gradient(closest-side,transparent calc(100% - var(--b)),#000 calc(100% - var(--b)/2),transparent 100%);
+  mask:radial-gradient(closest-side,transparent calc(100% - var(--b)),#000 calc(100% - var(--b)/2),transparent 100%)}
+.tms .tms-o{left:50%;top:0;width:calc(var(--o)*2);height:calc(var(--o)*2);margin-left:calc(var(--o)*-1);background:radial-gradient(closest-side,rgba(var(--tms-c),1.000) 0.0%,rgba(var(--tms-c),1.000) 6.2%,rgba(var(--tms-c),1.000) 12.5%,rgba(var(--tms-c),1.000) 18.8%,rgba(var(--tms-c),1.000) 25.0%,rgba(var(--tms-c),1.000) 31.2%,rgba(var(--tms-c),0.892) 37.5%,rgba(var(--tms-c),0.715) 43.8%,rgba(var(--tms-c),0.558) 50.0%,rgba(var(--tms-c),0.422) 56.2%,rgba(var(--tms-c),0.305) 62.5%,rgba(var(--tms-c),0.208) 68.8%,rgba(var(--tms-c),0.130) 75.0%,rgba(var(--tms-c),0.071) 81.2%,rgba(var(--tms-c),0.030) 87.5%,rgba(var(--tms-c),0.007) 93.8%,rgba(var(--tms-c),0.000) 100.0%)}
+.tms .tms-p{inset:var(--o);border:calc(var(--w)*.7) solid rgb(var(--tms-c));opacity:0}
+@keyframes tms-spin{to{transform:rotate(400deg)}}
+.tms-go .tms-k{animation:tms-lap 1.9s cubic-bezier(.5,0,.2,1) both}
+@keyframes tms-lap{to{transform:rotate(360deg)}}
+.tms-hit .tms-p{animation:tms-pulse 1.2s cubic-bezier(.2,.6,.3,1) both}
+@keyframes tms-pulse{0%{opacity:0;transform:none}8%{opacity:.95}45%{opacity:.5}100%{opacity:0;transform:scale(1.42)}}
+.tms-still *{animation:none!important}
+@media (prefers-reduced-motion:reduce){.tms *{animation:none!important}}
+
+/* the credit. Dark footers need nothing; on a light footer add class tmc-light to the link */
+a.tmc{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0;border:0;background:none;color:#fff;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a.tmc.tmc-light{color:#1A1A1A}
+/* site link rules (hover colour, underlines, drawn lines) must not reach the credit */
+a.tmc,a.tmc:hover,a.tmc:focus,a.tmc:active{color:#fff!important;text-decoration:none!important}
+a.tmc.tmc-light,a.tmc.tmc-light:hover,a.tmc.tmc-light:focus,a.tmc.tmc-light:active{color:#1A1A1A!important}
+a.tmc::before,a.tmc::after{content:none!important}
+.tmc .tms{--tms-c:190,187,228}.tmc.tmc-light .tms{--tms-c:61,58,122}
+.tmc-t{display:flex;flex-direction:column;gap:6px;line-height:1}.tmc-t small{font-size:12px;opacity:.85}.tmc .wd{display:block;overflow:visible}
+a.tmc:focus-visible{outline:2px solid currentColor;outline-offset:6px;border-radius:4px}
+</style><a class="tmc tmc-light" href="https://withtomoni.com/" aria-label="Website by Tomoni"><span class="tms" style="--m:32px;--o:5.4px;--w:1.6px" aria-hidden="true"><span class="tms-p"></span><span class="tms-k"><span class="tms-r"><span class="tms-t"></span><span class="tms-g"></span><span class="tms-o"></span></span></span><svg viewBox="-137.6 -126.6 992.2 992.2" aria-hidden="true" focusable="false"><path transform="translate(-158 733) scale(1 -1)" d="M158.0 256.0Q158.0 328.0 171.5 410.5Q185.0 493.0 211.0 605.0Q215.0 627.0 215.0 635.0Q215.0 677.0 185.0 713.0Q180.0 720.0 180.0 724.0Q180.0 733.0 192.0 733.0Q198.0 733.0 201.0 731.0Q227.0 717.0 253.5 679.5Q280.0 642.0 280.0 605.0Q280.0 586.0 273.0 571.0Q211.0 435.0 211.0 299.0Q211.0 257.0 217.0 224.0Q223.0 191.0 231.0 172.0Q239.0 153.0 246.0 153.0Q251.0 153.0 254.0 168.0Q263.0 222.0 277.5 264.5Q292.0 307.0 313.0 353.0Q323.0 374.0 331.0 374.0Q339.0 374.0 339.0 359.0Q339.0 349.0 335.0 338.0Q316.0 281.0 300.5 220.5Q285.0 160.0 285.0 98.0Q285.0 69.0 289.0 48.0Q291.0 34.0 291.0 30.0Q291.0 12.0 282.5 3.0Q274.0 -6.0 261.0 -6.0Q249.0 -6.0 237.0 0.5Q225.0 7.0 219.0 16.0Q158.0 114.0 158.0 256.0ZM589.0 441.0Q582.0 441.0 582.0 449.0Q582.0 457.0 592.0 470.0Q605.0 485.0 632.5 507.0Q660.0 529.0 677.0 541.0Q682.0 544.0 682.0 547.0Q682.0 553.0 664.5 556.5Q647.0 560.0 611.0 564.0L568.0 570.0Q538.0 576.0 511.5 591.5Q485.0 607.0 474.0 621.0Q470.0 626.0 470.0 630.0Q470.0 635.0 474.5 637.5Q479.0 640.0 484.0 640.0Q492.0 640.0 505.0 632.0Q508.0 631.0 521.0 625.5Q534.0 620.0 551.0 617.0Q582.0 612.0 620.0 612.0Q666.0 612.0 763.0 622.0Q791.0 625.0 808.5 613.0Q826.0 601.0 826.0 590.0Q826.0 574.0 808.5 563.0Q791.0 552.0 748.0 535.0Q699.0 516.0 666.5 498.5Q634.0 481.0 608.0 453.0Q598.0 441.0 589.0 441.0ZM457.0 213.0Q457.0 240.0 464.0 271.0Q467.0 284.0 479.5 306.5Q492.0 329.0 500.0 328.0Q510.0 328.0 510.0 320.0Q510.0 315.0 504.0 301.0Q498.0 287.0 495.0 279.0Q487.0 258.0 487.0 237.0Q487.0 204.0 507.0 174.5Q527.0 145.0 569.5 127.0Q612.0 109.0 676.0 109.0Q737.0 109.0 801.0 124.0Q811.0 126.0 815.0 126.0Q839.0 126.0 857.0 112.0Q875.0 98.0 875.0 82.0Q875.0 66.0 854.0 59.0Q811.0 45.0 726.0 42.0Q577.0 37.0 517.0 86.5Q457.0 136.0 457.0 213.0Z"/></svg></span><span class="tmc-t" aria-hidden="true"><small>Website by</small><svg class="wd" width="91.6" height="10" viewBox="0 958 1099 120" aria-hidden="true" focusable="false"><g transform="translate(0.0000 1072.8978) scale(0.156482 -0.156482)" fill="currentColor"><path d="M220 0V614H0V700H531V614H312V0Z"/><path d="M1643.1 -15.0Q1548.1 -15.0 1475.1 30.0Q1402.1 75.0 1360.6 157.0Q1319.1 239.0 1319.1 350.0Q1319.1 461.0 1360.6 543.5Q1402.1 626.0 1475.1 671.5Q1548.1 717.0 1643.1 717.0Q1738.1 717.0 1810.6 671.5Q1883.1 626.0 1924.6 543.5Q1966.1 461.0 1966.1 350.0Q1966.1 239.0 1924.6 157.0Q1883.1 75.0 1810.6 30.0Q1738.1 -15.0 1643.1 -15.0ZM1643.1 75.0Q1711.1 75.0 1762.6 109.0Q1814.1 143.0 1842.6 204.5Q1871.1 266.0 1871.1 350.0Q1871.1 435.0 1842.6 496.5Q1814.1 558.0 1762.6 592.0Q1711.1 626.0 1643.1 626.0Q1575.1 626.0 1523.6 592.0Q1472.1 558.0 1443.1 496.5Q1414.1 435.0 1414.1 350.0Q1414.1 266.0 1443.1 204.5Q1472.1 143.0 1523.6 109.0Q1575.1 75.0 1643.1 75.0Z"/><path d="M2754.2 0.0V700.0H2845.2L3063.2 353.0L3280.2 700.0H3373.2V0.0H3279.2V541.0L3089.2 233.0H3037.2L2846.2 541.0V0.0Z"/><path d="M4485.3 -15.0Q4390.3 -15.0 4317.3 30.0Q4244.3 75.0 4202.8 157.0Q4161.3 239.0 4161.3 350.0Q4161.3 461.0 4202.8 543.5Q4244.3 626.0 4317.3 671.5Q4390.3 717.0 4485.3 717.0Q4580.3 717.0 4652.8 671.5Q4725.3 626.0 4766.8 543.5Q4808.3 461.0 4808.3 350.0Q4808.3 239.0 4766.8 157.0Q4725.3 75.0 4652.8 30.0Q4580.3 -15.0 4485.3 -15.0ZM4485.3 75.0Q4553.3 75.0 4604.8 109.0Q4656.3 143.0 4684.8 204.5Q4713.3 266.0 4713.3 350.0Q4713.3 435.0 4684.8 496.5Q4656.3 558.0 4604.8 592.0Q4553.3 626.0 4485.3 626.0Q4417.3 626.0 4365.8 592.0Q4314.3 558.0 4285.3 496.5Q4256.3 435.0 4256.3 350.0Q4256.3 266.0 4285.3 204.5Q4314.3 143.0 4365.8 109.0Q4417.3 75.0 4485.3 75.0Z"/><path d="M5596.400000000001 0.0V700.0H5687.400000000001L6046.400000000001 161.0V700.0H6138.400000000001V0.0H6050.400000000001L5687.400000000001 549.0V0.0Z"/><path d="M6926.500000000001 0.0V700.0H7017.500000000001V0.0Z"/></g></svg></span></a><script>(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)');
+  function pulse(m){m.classList.remove('tms-hit');void m.offsetWidth;m.classList.add('tms-hit')}
+  function wake(m){
+    if(rm.matches||m.classList.contains('tms-go'))return;
+    m.classList.add('tms-go');pulse(m);
+    setTimeout(function(){m.classList.remove('tms-go')},2000);
+  }
+  [].forEach.call(document.querySelectorAll('.tms:not(.tms-still)'),function(m){
+    var z=m.closest('.tmc,.pane,figure')||m;
+    z.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')wake(m)});
+    z.addEventListener('focus',function(){if(z.matches(':focus-visible'))wake(m)});
+    z.addEventListener('click',function(e){
+      if(rm.matches)return;
+      if(m.classList.contains('tms-go'))pulse(m);else wake(m);
+    });
+    if('IntersectionObserver' in window&&z.matches('.tmc,.pane')){
+      new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setTimeout(function(){wake(m)},350)})},{threshold:1}).observe(m);
+    }
+  });
+})();
+</script><!-- /tomoni seal credit -->
   </div>
 </footer>
 
